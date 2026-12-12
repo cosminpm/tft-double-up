@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "best_pairs": {
     "0205002d02b000000000000000000000TFTSet17": {
       "name": "Beach Pop Juggernauts",
@@ -86,8 +86,8 @@
       "planner_code": "0205002d02b000000000000000000000TFTSet17",
       "tier_value": 1,
       "pairs": [
-        "02042000000000000000000000000000TFTSet17",
         "02023034000000000000000000000000TFTSet17",
+        "02012000000000000000000000000000TFTSet17",
         "02031020042000000000000000000000TFTSet17"
       ]
     },
@@ -176,99 +176,9 @@
       "planner_code": "02030000000000000000000000000000TFTSet17",
       "tier_value": 1,
       "pairs": [
-        "0200e000000000000000000000000000TFTSet17",
         "0202c042034000000000000000000000TFTSet17",
+        "02042001000000000000000000000000TFTSet17",
         "02010031050000000000000000000000TFTSet17"
-      ]
-    },
-    "0200e000000000000000000000000000TFTSet17": {
-      "name": "Choreography Slayers",
-      "champions": [
-        {
-          "name": "kayn",
-          "items": [],
-          "tier": "1",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "camille",
-          "items": [],
-          "tier": "2",
-          "is_3_star": true,
-          "is_carry": false
-        },
-        {
-          "name": "amumu",
-          "items": [
-            {
-              "name": "gargoyle stoneplate"
-            },
-            {
-              "name": "sunfire cape"
-            },
-            {
-              "name": "warmogs armor"
-            }
-          ],
-          "tier": "3",
-          "is_3_star": true,
-          "is_carry": true
-        },
-        {
-          "name": "briar",
-          "items": [],
-          "tier": "3",
-          "is_3_star": true,
-          "is_carry": false
-        },
-        {
-          "name": "viego",
-          "items": [
-            {
-              "name": "edge of night"
-            },
-            {
-              "name": "hand of justice"
-            },
-            {
-              "name": "infinity edge"
-            }
-          ],
-          "tier": "3",
-          "is_3_star": true,
-          "is_carry": true
-        },
-        {
-          "name": "yasuo",
-          "items": [],
-          "tier": "4",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "yone",
-          "items": [],
-          "tier": "4",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "nidalee",
-          "items": [],
-          "tier": "5",
-          "is_3_star": false,
-          "is_carry": false
-        }
-      ],
-      "tier": "S",
-      "play_style": "Slow Roll (7)",
-      "planner_code": "0200e000000000000000000000000000TFTSet17",
-      "tier_value": 1,
-      "pairs": [
-        "02030000000000000000000000000000TFTSet17",
-        "0202c042034000000000000000000000TFTSet17",
-        "02030033000000000000000000000000TFTSet17"
       ]
     },
     "02023034000000000000000000000000TFTSet17": {
@@ -446,99 +356,9 @@
       "planner_code": "0202c042034000000000000000000000TFTSet17",
       "tier_value": 1,
       "pairs": [
-        "0200e000000000000000000000000000TFTSet17",
         "02030000000000000000000000000000TFTSet17",
+        "02031000000000000000000000000000TFTSet17",
         "0201702002b000000000000000000000TFTSet17"
-      ]
-    },
-    "02030033000000000000000000000000TFTSet17": {
-      "name": "Hyperpop Arcanists",
-      "champions": [
-        {
-          "name": "kobuko",
-          "items": [
-            {
-              "name": "gargoyle stoneplate"
-            },
-            {
-              "name": "sunfire cape"
-            },
-            {
-              "name": "warmogs armor"
-            }
-          ],
-          "tier": "1",
-          "is_3_star": true,
-          "is_carry": true
-        },
-        {
-          "name": "ziggs",
-          "items": [
-            {
-              "name": "guinsoos rageblade"
-            },
-            {
-              "name": "hextech gunblade"
-            },
-            {
-              "name": "rabadons deathcap"
-            }
-          ],
-          "tier": "1",
-          "is_3_star": true,
-          "is_carry": true
-        },
-        {
-          "name": "lulu",
-          "items": [],
-          "tier": "2",
-          "is_3_star": true,
-          "is_carry": false
-        },
-        {
-          "name": "seraphine",
-          "items": [],
-          "tier": "2",
-          "is_3_star": true,
-          "is_carry": false
-        },
-        {
-          "name": "tristana",
-          "items": [],
-          "tier": "2",
-          "is_3_star": true,
-          "is_carry": false
-        },
-        {
-          "name": "swain",
-          "items": [],
-          "tier": "3",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "garen",
-          "items": [],
-          "tier": "4",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "teemo",
-          "items": [],
-          "tier": "5",
-          "is_3_star": false,
-          "is_carry": false
-        }
-      ],
-      "tier": "S",
-      "play_style": "Slow Roll (5)",
-      "planner_code": "02030033000000000000000000000000TFTSet17",
-      "tier_value": 1,
-      "pairs": [
-        "0200e000000000000000000000000000TFTSet17",
-        "02042001000000000000000000000000TFTSet17",
-        "02010031050000000000000000000000TFTSet17"
       ]
     },
     "0201c000000000000000000000000000TFTSet17": {
@@ -626,61 +446,30 @@
       "planner_code": "0201c000000000000000000000000000TFTSet17",
       "tier_value": 1,
       "pairs": [
-        "02042000000000000000000000000000TFTSet17",
-        "02031020042000000000000000000000TFTSet17",
-        "0200e000000000000000000000000000TFTSet17"
+        "0200e000000000000000000000000000TFTSet17",
+        "02010035012001000000000000000000TFTSet17",
+        "02031020042000000000000000000000TFTSet17"
       ]
     },
-    "02042000000000000000000000000000TFTSet17": {
-      "name": "Synthwave Choreographers",
+    "0200e000000000000000000000000000TFTSet17": {
+      "name": "Choreography Slayers",
       "champions": [
         {
-          "name": "lucian",
+          "name": "kayn",
+          "items": [],
+          "tier": "1",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "camille",
           "items": [],
           "tier": "2",
-          "is_3_star": false,
+          "is_3_star": true,
           "is_carry": false
         },
         {
-          "name": "galio",
-          "items": [],
-          "tier": "3",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "ksante",
-          "items": [],
-          "tier": "3",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "swain",
-          "items": [],
-          "tier": "3",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "ahri",
-          "items": [
-            {
-              "name": "jeweled gauntlet"
-            },
-            {
-              "name": "spear of shojin"
-            },
-            {
-              "name": "strikers flail"
-            }
-          ],
-          "tier": "4",
-          "is_3_star": false,
-          "is_carry": true
-        },
-        {
-          "name": "garen",
+          "name": "amumu",
           "items": [
             {
               "name": "gargoyle stoneplate"
@@ -692,33 +481,154 @@
               "name": "warmogs armor"
             }
           ],
-          "tier": "4",
-          "is_3_star": false,
+          "tier": "3",
+          "is_3_star": true,
           "is_carry": true
         },
         {
-          "name": "leona",
+          "name": "briar",
+          "items": [],
+          "tier": "3",
+          "is_3_star": true,
+          "is_carry": false
+        },
+        {
+          "name": "viego",
+          "items": [
+            {
+              "name": "edge of night"
+            },
+            {
+              "name": "hand of justice"
+            },
+            {
+              "name": "infinity edge"
+            }
+          ],
+          "tier": "3",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "yasuo",
           "items": [],
           "tier": "4",
           "is_3_star": false,
           "is_carry": false
         },
         {
-          "name": "mel",
+          "name": "yone",
           "items": [],
           "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "nidalee",
+          "items": [],
+          "tier": "5",
           "is_3_star": false,
           "is_carry": false
         }
       ],
-      "tier": "S",
-      "play_style": "Fast 8",
-      "planner_code": "02042000000000000000000000000000TFTSet17",
-      "tier_value": 1,
+      "tier": "A",
+      "play_style": "Slow Roll (7)",
+      "planner_code": "0200e000000000000000000000000000TFTSet17",
+      "tier_value": 0.8,
       "pairs": [
-        "0205002d02b000000000000000000000TFTSet17",
-        "0200103f000000000000000000000000TFTSet17",
-        "0205002d000000000000000000000000TFTSet17"
+        "02030000000000000000000000000000TFTSet17",
+        "0202c042034000000000000000000000TFTSet17",
+        "0201c000000000000000000000000000TFTSet17"
+      ]
+    },
+    "02030033000000000000000000000000TFTSet17": {
+      "name": "Hyperpop Arcanists",
+      "champions": [
+        {
+          "name": "kobuko",
+          "items": [
+            {
+              "name": "gargoyle stoneplate"
+            },
+            {
+              "name": "sunfire cape"
+            },
+            {
+              "name": "warmogs armor"
+            }
+          ],
+          "tier": "1",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "ziggs",
+          "items": [
+            {
+              "name": "guinsoos rageblade"
+            },
+            {
+              "name": "hextech gunblade"
+            },
+            {
+              "name": "rabadons deathcap"
+            }
+          ],
+          "tier": "1",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "lulu",
+          "items": [],
+          "tier": "2",
+          "is_3_star": true,
+          "is_carry": false
+        },
+        {
+          "name": "seraphine",
+          "items": [],
+          "tier": "2",
+          "is_3_star": true,
+          "is_carry": false
+        },
+        {
+          "name": "tristana",
+          "items": [],
+          "tier": "2",
+          "is_3_star": true,
+          "is_carry": false
+        },
+        {
+          "name": "swain",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "garen",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "teemo",
+          "items": [],
+          "tier": "5",
+          "is_3_star": false,
+          "is_carry": false
+        }
+      ],
+      "tier": "A",
+      "play_style": "Slow Roll (5)",
+      "planner_code": "02030033000000000000000000000000TFTSet17",
+      "tier_value": 0.8,
+      "pairs": [
+        "02010035012000000000000000000000TFTSet17",
+        "02042001000000000000000000000000TFTSet17",
+        "02010031050000000000000000000000TFTSet17"
       ]
     },
     "02031042000000000000000000000000TFTSet17": {
@@ -806,9 +716,99 @@
       "planner_code": "02031042000000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "0200e000000000000000000000000000TFTSet17",
-        "0200e000000000000000000000000000TFTSet17",
-        "02030033000000000000000000000000TFTSet17"
+        "02030000000000000000000000000000TFTSet17",
+        "02030000000000000000000000000000TFTSet17",
+        "02010035012000000000000000000000TFTSet17"
+      ]
+    },
+    "02042000000000000000000000000000TFTSet17": {
+      "name": "Synthwave Choreographers",
+      "champions": [
+        {
+          "name": "lucian",
+          "items": [],
+          "tier": "2",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "galio",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "ksante",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "swain",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "ahri",
+          "items": [
+            {
+              "name": "jeweled gauntlet"
+            },
+            {
+              "name": "spear of shojin"
+            },
+            {
+              "name": "strikers flail"
+            }
+          ],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": true
+        },
+        {
+          "name": "garen",
+          "items": [
+            {
+              "name": "gargoyle stoneplate"
+            },
+            {
+              "name": "sunfire cape"
+            },
+            {
+              "name": "warmogs armor"
+            }
+          ],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": true
+        },
+        {
+          "name": "leona",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "mel",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        }
+      ],
+      "tier": "A",
+      "play_style": "Fast 8",
+      "planner_code": "02042000000000000000000000000000TFTSet17",
+      "tier_value": 0.8,
+      "pairs": [
+        "0205002d02b000000000000000000000TFTSet17",
+        "0205002d02b000000000000000000000TFTSet17",
+        "0201c000000000000000000000000000TFTSet17"
       ]
     },
     "02000000000000000000000000000000TFTSet17": {
@@ -896,9 +896,9 @@
       "planner_code": "02000000000000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
+        "02030000000000000000000000000000TFTSet17",
         "0202c042034000000000000000000000TFTSet17",
-        "0202c042034000000000000000000000TFTSet17",
-        "02030033000000000000000000000000TFTSet17"
+        "0202c042034000000000000000000000TFTSet17"
       ]
     },
     "0205001102d000000000000000000000TFTSet17": {
@@ -986,9 +986,9 @@
       "planner_code": "0205001102d000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "02023034000000000000000000000000TFTSet17",
         "0201c000000000000000000000000000TFTSet17",
-        "02042000000000000000000000000000TFTSet17"
+        "02023034000000000000000000000000TFTSet17",
+        "02000000000000000000000000000000TFTSet17"
       ]
     },
     "0202c000000000000000000000000000TFTSet17": {
@@ -1076,7 +1076,7 @@
       "planner_code": "0202c000000000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "0200e000000000000000000000000000TFTSet17",
+        "0203e042000000000000000000000000TFTSet17",
         "02042001000000000000000000000000TFTSet17",
         "02010031050000000000000000000000TFTSet17"
       ]
@@ -1166,9 +1166,9 @@
       "planner_code": "0200103f000000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "02023034000000000000000000000000TFTSet17",
+        "0205002d02b000000000000000000000TFTSet17",
         "0201c000000000000000000000000000TFTSet17",
-        "02042000000000000000000000000000TFTSet17"
+        "02023034000000000000000000000000TFTSet17"
       ]
     },
     "0203e042000000000000000000000000TFTSet17": {
@@ -1256,9 +1256,9 @@
       "planner_code": "0203e042000000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "02030000000000000000000000000000TFTSet17",
-        "02030033000000000000000000000000TFTSet17",
-        "0201c000000000000000000000000000TFTSet17"
+        "0205002d02b000000000000000000000TFTSet17",
+        "0201c000000000000000000000000000TFTSet17",
+        "02030000000000000000000000000000TFTSet17"
       ]
     },
     "0201102b000000000000000000000000TFTSet17": {
@@ -1346,12 +1346,12 @@
       "planner_code": "0201102b000000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "0200e000000000000000000000000000TFTSet17",
         "0202c042034000000000000000000000TFTSet17",
-        "02030033000000000000000000000000TFTSet17"
+        "0203e042000000000000000000000000TFTSet17",
+        "02010035012000000000000000000000TFTSet17"
       ]
     },
-    "02035012000000000000000000000000TFTSet17": {
+    "02010035012001000000000000000000TFTSet17": {
       "name": "Ionic Spark Hitmakers",
       "champions": [
         {
@@ -1362,23 +1362,23 @@
           "is_carry": false
         },
         {
-          "name": "yunara",
-          "items": [],
-          "tier": "1",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "lucian",
+          "name": "annie",
           "items": [],
           "tier": "2",
           "is_3_star": false,
           "is_carry": false
         },
         {
-          "name": "galio",
+          "name": "tibbers",
           "items": [],
           "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "aurora",
+          "items": [],
+          "tier": "4",
           "is_3_star": false,
           "is_carry": false
         },
@@ -1424,7 +1424,7 @@
           "is_carry": false
         },
         {
-          "name": "nunu",
+          "name": "miss fortune",
           "items": [],
           "tier": "5",
           "is_3_star": false,
@@ -1433,12 +1433,12 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "02035012000000000000000000000000TFTSet17",
+      "planner_code": "02010035012001000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
         "0205002d02b000000000000000000000TFTSet17",
-        "0205002d000000000000000000000000TFTSet17",
-        "0202d000000000000000000000000000TFTSet17"
+        "0201c000000000000000000000000000TFTSet17",
+        "02023034000000000000000000000000TFTSet17"
       ]
     },
     "0201003502d000000000000000000000TFTSet17": {
@@ -1707,8 +1707,8 @@
       "tier_value": 0.8,
       "pairs": [
         "0200e000000000000000000000000000TFTSet17",
-        "02031020042000000000000000000000TFTSet17",
-        "0201704e000000000000000000000000TFTSet17"
+        "0201704e000000000000000000000000TFTSet17",
+        "02031020042000000000000000000000TFTSet17"
       ]
     },
     "02031020042000000000000000000000TFTSet17": {
@@ -1887,8 +1887,8 @@
       "tier_value": 0.8,
       "pairs": [
         "02030000000000000000000000000000TFTSet17",
-        "02030033000000000000000000000000TFTSet17",
-        "0200e000000000000000000000000000TFTSet17"
+        "02050041000000000000000000000000TFTSet17",
+        "02010035012000000000000000000000TFTSet17"
       ]
     },
     "0201704e000000000000000000000000TFTSet17": {
@@ -2066,9 +2066,9 @@
       "planner_code": "02031000000000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "0200e000000000000000000000000000TFTSet17",
         "0202c042034000000000000000000000TFTSet17",
-        "02030033000000000000000000000000TFTSet17"
+        "02050041000000000000000000000000TFTSet17",
+        "02042001000000000000000000000000TFTSet17"
       ]
     },
     "0201702002b000000000000000000000TFTSet17": {
@@ -2158,7 +2158,7 @@
       "tier_value": 0.8,
       "pairs": [
         "0202c042034000000000000000000000TFTSet17",
-        "02030033000000000000000000000000TFTSet17",
+        "02010035012000000000000000000000TFTSet17",
         "02010031050000000000000000000000TFTSet17"
       ]
     },
@@ -2247,8 +2247,8 @@
       "planner_code": "0205002d000000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "02042000000000000000000000000000TFTSet17",
         "02023034000000000000000000000000TFTSet17",
+        "02012000000000000000000000000000TFTSet17",
         "02031020042000000000000000000000TFTSet17"
       ]
     },
@@ -2427,8 +2427,8 @@
       "planner_code": "02042001000000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "02030033000000000000000000000000TFTSet17",
         "02030000000000000000000000000000TFTSet17",
+        "02031000000000000000000000000000TFTSet17",
         "02010035012000000000000000000000TFTSet17"
       ]
     },
@@ -2518,8 +2518,8 @@
       "tier_value": 0.8,
       "pairs": [
         "02030000000000000000000000000000TFTSet17",
-        "02030033000000000000000000000000TFTSet17",
-        "0200e000000000000000000000000000TFTSet17"
+        "0201c000000000000000000000000000TFTSet17",
+        "0201702002b000000000000000000000TFTSet17"
       ]
     },
     "02050000000000000000000000000000TFTSet17": {
@@ -2607,8 +2607,8 @@
       "planner_code": "02050000000000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "02030033000000000000000000000000TFTSet17",
-        "0200e000000000000000000000000000TFTSet17",
+        "0203102004203202b000000000000000TFTSet17",
+        "0203e042000000000000000000000000TFTSet17",
         "02042001000000000000000000000000TFTSet17"
       ]
     },
@@ -2697,9 +2697,9 @@
       "planner_code": "02010035012000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "0200e000000000000000000000000000TFTSet17",
-        "02030033000000000000000000000000TFTSet17",
-        "0202c042034000000000000000000000TFTSet17"
+        "0202c042034000000000000000000000TFTSet17",
+        "02042001000000000000000000000000TFTSet17",
+        "02042001000000000000000000000000TFTSet17"
       ]
     },
     "02050041000000000000000000000000TFTSet17": {
@@ -2788,7 +2788,7 @@
       "tier_value": 0.8,
       "pairs": [
         "0202c042034000000000000000000000TFTSet17",
-        "0200e000000000000000000000000000TFTSet17",
+        "02010035012000000000000000000000TFTSet17",
         "02042001000000000000000000000000TFTSet17"
       ]
     }
@@ -2816,16 +2816,6 @@
     "infinity edge": "https://sunderarmor.com/items/InfinityEdge.png",
     "lulu": "https://sunderarmor.com/characters/Skin/19/Lulu.png",
     "syndra": "https://sunderarmor.com/characters/Skin/19/Syndra.png",
-    "kayn": "https://sunderarmor.com/characters/Skin/19/Kayn.png",
-    "camille": "https://sunderarmor.com/characters/Skin/19/Camille.png",
-    "amumu": "https://sunderarmor.com/characters/Skin/19/Amumu.png",
-    "briar": "https://sunderarmor.com/characters/Skin/19/Briar.png",
-    "viego": "https://sunderarmor.com/characters/Skin/19/Viego.png",
-    "edge of night": "https://sunderarmor.com/items/EdgeofNight.png",
-    "hand of justice": "https://sunderarmor.com/items/HandofJustice.png",
-    "yasuo": "https://sunderarmor.com/characters/Skin/19/Yasuo.png",
-    "yone": "https://sunderarmor.com/characters/Skin/19/Yone.png",
-    "nidalee": "https://sunderarmor.com/characters/Skin/19/Nidalee.png",
     "lucian": "https://sunderarmor.com/characters/Skin/19/Lucian.png",
     "nasus": "https://sunderarmor.com/characters/Skin/19/Nasus.png",
     "galio": "https://sunderarmor.com/characters/Skin/19/Galio.png",
@@ -2844,24 +2834,34 @@
     "seraphine": "https://sunderarmor.com/characters/Skin/19/Seraphine.png",
     "leona": "https://sunderarmor.com/characters/Skin/19/Leona.png",
     "vi": "https://sunderarmor.com/characters/Skin/19/Vi.png",
-    "kobuko": "https://sunderarmor.com/characters/Skin/19/Kobuko.png",
-    "hextech gunblade": "https://sunderarmor.com/items/HextechGunblade.png",
-    "rabadons deathcap": "https://sunderarmor.com/items/RabadonsDeathcap.png",
-    "tristana": "https://sunderarmor.com/characters/Skin/19/Tristana.png",
-    "swain": "https://sunderarmor.com/characters/Skin/19/Swain.png",
-    "garen": "https://sunderarmor.com/characters/Skin/19/Garen.png",
-    "teemo": "https://sunderarmor.com/characters/Skin/19/Teemo.png",
     "bard": "https://sunderarmor.com/characters/Skin/19/Bard.png",
+    "swain": "https://sunderarmor.com/characters/Skin/19/Swain.png",
     "kayle": "https://sunderarmor.com/characters/Skin/19/Kayle.png",
     "jeweled gauntlet": "https://sunderarmor.com/items/JeweledGauntlet.png",
     "strikers flail": "https://sunderarmor.com/items/StrikersFlail.png",
     "locke": "https://sunderarmor.com/characters/Skin/19/Locke.png",
-    "ahri": "https://sunderarmor.com/characters/Skin/19/Ahri.png",
+    "kayn": "https://sunderarmor.com/characters/Skin/19/Kayn.png",
+    "camille": "https://sunderarmor.com/characters/Skin/19/Camille.png",
+    "amumu": "https://sunderarmor.com/characters/Skin/19/Amumu.png",
+    "briar": "https://sunderarmor.com/characters/Skin/19/Briar.png",
+    "viego": "https://sunderarmor.com/characters/Skin/19/Viego.png",
+    "edge of night": "https://sunderarmor.com/items/EdgeofNight.png",
+    "hand of justice": "https://sunderarmor.com/items/HandofJustice.png",
+    "yasuo": "https://sunderarmor.com/characters/Skin/19/Yasuo.png",
+    "yone": "https://sunderarmor.com/characters/Skin/19/Yone.png",
+    "nidalee": "https://sunderarmor.com/characters/Skin/19/Nidalee.png",
+    "kobuko": "https://sunderarmor.com/characters/Skin/19/Kobuko.png",
+    "hextech gunblade": "https://sunderarmor.com/items/HextechGunblade.png",
+    "rabadons deathcap": "https://sunderarmor.com/items/RabadonsDeathcap.png",
+    "tristana": "https://sunderarmor.com/characters/Skin/19/Tristana.png",
+    "garen": "https://sunderarmor.com/characters/Skin/19/Garen.png",
+    "teemo": "https://sunderarmor.com/characters/Skin/19/Teemo.png",
     "neeko": "https://sunderarmor.com/characters/Skin/19/Neeko.png",
     "gragas": "https://sunderarmor.com/characters/Skin/19/Gragas.png",
     "ekko": "https://sunderarmor.com/characters/Skin/19/Ekko.png",
     "evelynn": "https://sunderarmor.com/characters/Skin/19/Evelynn.png",
     "akali kda": "https://sunderarmor.com/characters/Skin/19/AkaliKDA.png",
+    "ahri": "https://sunderarmor.com/characters/Skin/19/Ahri.png",
     "steraks gage": "https://sunderarmor.com/items/SteraksGage.png",
     "nashors tooth": "https://sunderarmor.com/items/NashorsTooth.png",
     "illaoi": "https://sunderarmor.com/characters/Skin/19/Illaoi.png",
@@ -2887,11 +2887,11 @@
     "aphelios": "https://sunderarmor.com/characters/Skin/19/Aphelios.png",
     "draven": "https://sunderarmor.com/characters/Skin/19/Draven.png",
     "elise": "https://sunderarmor.com/characters/Skin/19/Elise.png",
+    "aurora": "https://sunderarmor.com/characters/Skin/19/Aurora.png",
     "jinx": "https://sunderarmor.com/characters/Skin/19/Jinx.png",
     "shyvana": "https://sunderarmor.com/characters/Skin/19/Shyvana.png",
     "gwen": "https://sunderarmor.com/characters/Skin/19/Gwen.png",
     "nunu": "https://sunderarmor.com/characters/Skin/19/Nunu.png",
-    "aurora": "https://sunderarmor.com/characters/Skin/19/Aurora.png",
     "morellonomicon": "https://sunderarmor.com/items/Morellonomicon.png",
     "kaisa": "https://sunderarmor.com/characters/Skin/19/Kaisa.png",
     "samira": "https://sunderarmor.com/characters/Skin/19/Samira.png",
