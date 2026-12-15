@@ -1,96 +1,6 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "best_pairs": {
-    "0205002d02b000000000000000000000TFTSet17": {
-      "name": "Beach Pop Juggernauts",
-      "champions": [
-        {
-          "name": "olaf",
-          "items": [],
-          "tier": "1",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "taric",
-          "items": [],
-          "tier": "1",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "graves",
-          "items": [],
-          "tier": "4",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "vayne",
-          "items": [
-            {
-              "name": "guinsoos rageblade"
-            },
-            {
-              "name": "krakens fury"
-            },
-            {
-              "name": "last whisper"
-            }
-          ],
-          "tier": "4",
-          "is_3_star": false,
-          "is_carry": true
-        },
-        {
-          "name": "yorick",
-          "items": [],
-          "tier": "4",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "zac",
-          "items": [
-            {
-              "name": "gargoyle stoneplate"
-            },
-            {
-              "name": "sunfire cape"
-            },
-            {
-              "name": "warmogs armor"
-            }
-          ],
-          "tier": "4",
-          "is_3_star": false,
-          "is_carry": true
-        },
-        {
-          "name": "pyke",
-          "items": [],
-          "tier": "5",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "twisted fate",
-          "items": [],
-          "tier": "5",
-          "is_3_star": false,
-          "is_carry": false
-        }
-      ],
-      "tier": "S",
-      "play_style": "Fast 8",
-      "planner_code": "0205002d02b000000000000000000000TFTSet17",
-      "tier_value": 1,
-      "pairs": [
-        "02023034000000000000000000000000TFTSet17",
-        "02012000000000000000000000000000TFTSet17",
-        "02031020042000000000000000000000TFTSet17"
-      ]
-    },
     "02030000000000000000000000000000TFTSet17": {
       "name": "Beach Pop Swiftstrikers",
       "champions": [
@@ -266,7 +176,7 @@
       "planner_code": "02023034000000000000000000000000TFTSet17",
       "tier_value": 1,
       "pairs": [
-        "0205002d02b000000000000000000000TFTSet17",
+        "0201704e000000000000000000000000TFTSet17",
         "0205002d000000000000000000000000TFTSet17",
         "0202d000000000000000000000000000TFTSet17"
       ]
@@ -451,6 +361,96 @@
         "02031020042000000000000000000000TFTSet17"
       ]
     },
+    "0205002d02b000000000000000000000TFTSet17": {
+      "name": "Beach Pop Juggernauts",
+      "champions": [
+        {
+          "name": "olaf",
+          "items": [],
+          "tier": "1",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "taric",
+          "items": [],
+          "tier": "1",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "graves",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "vayne",
+          "items": [
+            {
+              "name": "guinsoos rageblade"
+            },
+            {
+              "name": "krakens fury"
+            },
+            {
+              "name": "last whisper"
+            }
+          ],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": true
+        },
+        {
+          "name": "yorick",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "zac",
+          "items": [
+            {
+              "name": "gargoyle stoneplate"
+            },
+            {
+              "name": "sunfire cape"
+            },
+            {
+              "name": "warmogs armor"
+            }
+          ],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": true
+        },
+        {
+          "name": "pyke",
+          "items": [],
+          "tier": "5",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "twisted fate",
+          "items": [],
+          "tier": "5",
+          "is_3_star": false,
+          "is_carry": false
+        }
+      ],
+      "tier": "A",
+      "play_style": "Fast 8",
+      "planner_code": "0205002d02b000000000000000000000TFTSet17",
+      "tier_value": 0.8,
+      "pairs": [
+        "02023034000000000000000000000000TFTSet17",
+        "02012000000000000000000000000000TFTSet17",
+        "02031020042000000000000000000000TFTSet17"
+      ]
+    },
     "0200e000000000000000000000000000TFTSet17": {
       "name": "Choreography Slayers",
       "champions": [
@@ -537,8 +537,8 @@
       "tier_value": 0.8,
       "pairs": [
         "02030000000000000000000000000000TFTSet17",
-        "0202c042034000000000000000000000TFTSet17",
-        "0201c000000000000000000000000000TFTSet17"
+        "0201c000000000000000000000000000TFTSet17",
+        "0202c042034000000000000000000000TFTSet17"
       ]
     },
     "02030033000000000000000000000000TFTSet17": {
@@ -806,9 +806,9 @@
       "planner_code": "02042000000000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "0205002d02b000000000000000000000TFTSet17",
-        "0205002d02b000000000000000000000TFTSet17",
-        "0201c000000000000000000000000000TFTSet17"
+        "0201c000000000000000000000000000TFTSet17",
+        "0205002d000000000000000000000000TFTSet17",
+        "0202d000000000000000000000000000TFTSet17"
       ]
     },
     "02000000000000000000000000000000TFTSet17": {
@@ -986,8 +986,8 @@
       "planner_code": "0205001102d000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "0201c000000000000000000000000000TFTSet17",
         "02023034000000000000000000000000TFTSet17",
+        "0201c000000000000000000000000000TFTSet17",
         "02000000000000000000000000000000TFTSet17"
       ]
     },
@@ -1166,9 +1166,9 @@
       "planner_code": "0200103f000000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "0205002d02b000000000000000000000TFTSet17",
+        "02023034000000000000000000000000TFTSet17",
         "0201c000000000000000000000000000TFTSet17",
-        "02023034000000000000000000000000TFTSet17"
+        "02042000000000000000000000000000TFTSet17"
       ]
     },
     "0203e042000000000000000000000000TFTSet17": {
@@ -1256,9 +1256,9 @@
       "planner_code": "0203e042000000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "0205002d02b000000000000000000000TFTSet17",
+        "02030000000000000000000000000000TFTSet17",
         "0201c000000000000000000000000000TFTSet17",
-        "02030000000000000000000000000000TFTSet17"
+        "0202d000000000000000000000000000TFTSet17"
       ]
     },
     "0201102b000000000000000000000000TFTSet17": {
@@ -1436,9 +1436,9 @@
       "planner_code": "02010035012001000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "0205002d02b000000000000000000000TFTSet17",
+        "02023034000000000000000000000000TFTSet17",
         "0201c000000000000000000000000000TFTSet17",
-        "02023034000000000000000000000000TFTSet17"
+        "0202d000000000000000000000000000TFTSet17"
       ]
     },
     "0201003502d000000000000000000000TFTSet17": {
@@ -1616,9 +1616,9 @@
       "planner_code": "02012000000000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "0205002d02b000000000000000000000TFTSet17",
-        "0205002d000000000000000000000000TFTSet17",
-        "0202d000000000000000000000000000TFTSet17"
+        "0201704e000000000000000000000000TFTSet17",
+        "0202d000000000000000000000000000TFTSet17",
+        "0205002d000000000000000000000000TFTSet17"
       ]
     },
     "0201001c02d000000000000000000000TFTSet17": {
@@ -1796,9 +1796,9 @@
       "planner_code": "02031020042000000000000000000000TFTSet17",
       "tier_value": 0.8,
       "pairs": [
-        "0205002d02b000000000000000000000TFTSet17",
+        "02023034000000000000000000000000TFTSet17",
         "0201c000000000000000000000000000TFTSet17",
-        "02023034000000000000000000000000TFTSet17"
+        "0202d000000000000000000000000000TFTSet17"
       ]
     },
     "0203102004203202b000000000000000TFTSet17": {
@@ -2794,28 +2794,19 @@
     }
   },
   "champion_weapon_images": {
-    "olaf": "https://sunderarmor.com/characters/Skin/19/Olaf.png",
     "taric": "https://sunderarmor.com/characters/Skin/19/Taric.png",
-    "graves": "https://sunderarmor.com/characters/Skin/19/Graves.png",
-    "vayne": "https://sunderarmor.com/characters/Skin/19/Vayne.png",
-    "guinsoos rageblade": "https://sunderarmor.com/items/GuinsoosRageblade.png",
-    "krakens fury": "https://sunderarmor.com/items/KrakensFury.png",
-    "last whisper": "https://sunderarmor.com/items/LastWhisper.png",
-    "yorick": "https://sunderarmor.com/characters/Skin/19/Yorick.png",
-    "zac": "https://sunderarmor.com/characters/Skin/19/Zac.png",
-    "gargoyle stoneplate": "https://sunderarmor.com/items/GargoyleStoneplate.png",
-    "sunfire cape": "https://sunderarmor.com/items/SunfireCape.png",
-    "warmogs armor": "https://sunderarmor.com/items/WarmogsArmor.png",
-    "pyke": "https://sunderarmor.com/characters/Skin/19/Pyke.png",
-    "twisted fate": "https://sunderarmor.com/characters/Skin/19/TwistedFate.png",
     "ziggs": "https://sunderarmor.com/characters/Skin/19/Ziggs.png",
     "annie": "https://sunderarmor.com/characters/Skin/19/Annie.png",
     "crownguard": "https://sunderarmor.com/items/Crownguard.png",
+    "gargoyle stoneplate": "https://sunderarmor.com/items/GargoyleStoneplate.png",
     "ashe": "https://sunderarmor.com/characters/Skin/19/Ashe.png",
     "deathblade": "https://sunderarmor.com/items/Deathblade.png",
     "infinity edge": "https://sunderarmor.com/items/InfinityEdge.png",
+    "last whisper": "https://sunderarmor.com/items/LastWhisper.png",
     "lulu": "https://sunderarmor.com/characters/Skin/19/Lulu.png",
     "syndra": "https://sunderarmor.com/characters/Skin/19/Syndra.png",
+    "yorick": "https://sunderarmor.com/characters/Skin/19/Yorick.png",
+    "zac": "https://sunderarmor.com/characters/Skin/19/Zac.png",
     "lucian": "https://sunderarmor.com/characters/Skin/19/Lucian.png",
     "nasus": "https://sunderarmor.com/characters/Skin/19/Nasus.png",
     "galio": "https://sunderarmor.com/characters/Skin/19/Galio.png",
@@ -2823,6 +2814,8 @@
     "jhin": "https://sunderarmor.com/characters/Skin/19/Jhin.png",
     "mel": "https://sunderarmor.com/characters/Skin/19/Mel.png",
     "thresh": "https://sunderarmor.com/characters/Skin/19/Thresh.png",
+    "sunfire cape": "https://sunderarmor.com/items/SunfireCape.png",
+    "warmogs armor": "https://sunderarmor.com/items/WarmogsArmor.png",
     "vladimir": "https://sunderarmor.com/characters/Skin/19/Vladimir.png",
     "kennen": "https://sunderarmor.com/characters/Skin/19/Kennen.png",
     "lillia": "https://sunderarmor.com/characters/Skin/19/Lillia.png",
@@ -2834,12 +2827,19 @@
     "seraphine": "https://sunderarmor.com/characters/Skin/19/Seraphine.png",
     "leona": "https://sunderarmor.com/characters/Skin/19/Leona.png",
     "vi": "https://sunderarmor.com/characters/Skin/19/Vi.png",
+    "olaf": "https://sunderarmor.com/characters/Skin/19/Olaf.png",
     "bard": "https://sunderarmor.com/characters/Skin/19/Bard.png",
     "swain": "https://sunderarmor.com/characters/Skin/19/Swain.png",
     "kayle": "https://sunderarmor.com/characters/Skin/19/Kayle.png",
+    "guinsoos rageblade": "https://sunderarmor.com/items/GuinsoosRageblade.png",
     "jeweled gauntlet": "https://sunderarmor.com/items/JeweledGauntlet.png",
     "strikers flail": "https://sunderarmor.com/items/StrikersFlail.png",
     "locke": "https://sunderarmor.com/characters/Skin/19/Locke.png",
+    "graves": "https://sunderarmor.com/characters/Skin/19/Graves.png",
+    "vayne": "https://sunderarmor.com/characters/Skin/19/Vayne.png",
+    "krakens fury": "https://sunderarmor.com/items/KrakensFury.png",
+    "pyke": "https://sunderarmor.com/characters/Skin/19/Pyke.png",
+    "twisted fate": "https://sunderarmor.com/characters/Skin/19/TwistedFate.png",
     "kayn": "https://sunderarmor.com/characters/Skin/19/Kayn.png",
     "camille": "https://sunderarmor.com/characters/Skin/19/Camille.png",
     "amumu": "https://sunderarmor.com/characters/Skin/19/Amumu.png",
