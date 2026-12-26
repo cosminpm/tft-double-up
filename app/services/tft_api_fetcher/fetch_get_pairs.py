@@ -9,7 +9,11 @@ from app.utils.consts import NUMBER_OF_COLLISIONS, SAME_PLAY_STYLE_SCORE, TIER_O
 
 
 def fetch_pairs(comps: list[Composition], top_n: int = 3) -> dict[Composition, list[Composition]]:
-    """Get the best pairs for all the compositions based on multiple scoring factors."""
+    """Get the best pairs for all the compositions based on multiple scoring factors.
+
+    The compositions that need an augment get pairs, but they are never the pair of another one:
+    most games the teammate is not offered that augment, so they can't play it.
+    """
 
     def number_of_collisions(c1: Composition, c2: Composition) -> float:
         # More than 2 collisions
@@ -62,13 +66,12 @@ def fetch_pairs(comps: list[Composition], top_n: int = 3) -> dict[Composition, l
             if score is None:
                 continue
 
-            heapq.heappush(result[comp_1], (score, comp_2))
-            if len(result[comp_1]) > top_n:
-                heapq.heappop(result[comp_1])
-
-            heapq.heappush(result[comp_2], (score, comp_1))
-            if len(result[comp_2]) > top_n:
-                heapq.heappop(result[comp_2])
+            for comp, pair in ((comp_1, comp_2), (comp_2, comp_1)):
+                if pair.needs_augment:
+                    continue
+                heapq.heappush(result[comp], (score, pair))
+                if len(result[comp]) > top_n:
+                    heapq.heappop(result[comp])
 
     final_result: dict[Composition, list[Composition]] = {
         comp: [comp_obj for _, comp_obj in sorted(heap, key=lambda x: x[0], reverse=True)]
@@ -107,6 +110,7 @@ def sorted_best_pairs(raw_pairs: dict[Composition, list[Composition]]) -> dict[s
             tier=key.tier,
             play_style=key.play_style,
             planner_code=key.planner_code,
+            needs_augment=key.needs_augment,
         )
         result[keys[key]] = {
             **sorted_key.model_dump(),

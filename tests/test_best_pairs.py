@@ -163,6 +163,32 @@ def test_items_matter_less_than_the_champions_tier_and_play_style():
     assert best_pairs_of(first, low_tier, other_style) == ["other style", "low tier"]
 
 
+def test_comps_that_need_an_augment_are_not_recommended_but_get_pairs():
+    one, two = comp("One", "ahri"), comp("Two", "bard")
+    first, second = comp("First", "ekko"), comp("Second", "zoe")
+    first.needs_augment = second.needs_augment = True
+    comps = [one, first, second, two]
+    normal = {"One", "Two"}
+    expected = {"One": {"Two"}, "Two": {"One"}, "First": normal, "Second": normal}
+
+    assert pairs_by_name(comps) == expected
+    assert pairs_by_name(comps[::-1]) == expected
+
+
+def test_the_augment_label_is_read_next_to_the_play_style():
+    page = page_response({"One": ["Ahri"], "Two": ["Bard"]})
+    style = b'<div class="team-playstyle">Fast 8</div>'
+    label = b'<div class="team-playstyle augment">Augment</div>'
+    page.content = page.content.replace(style, style + label, 1)
+
+    comps = fetch_top_compositions(page, planner_response(TFTSet18=["Ahri", "Bard"]))
+    result = sorted_best_pairs(fetch_pairs(comps))
+
+    assert {name: c["needs_augment"] for name, c in result.items()} == {"One": True, "Two": False}
+    assert {c["play_style"] for c in result.values()} == {"Fast 8"}
+    assert {name: c["pairs"] for name, c in result.items()} == {"One": ["Two"], "Two": []}
+
+
 def test_a_comp_without_valid_pairs_is_kept():
     comps = [comp("One", "ahri", carry="ahri"), comp("Two", "ahri", carry="ahri")]
 
