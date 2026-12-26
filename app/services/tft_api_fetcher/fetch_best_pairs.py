@@ -7,13 +7,15 @@ from app.services.tft_api_fetcher.fetch_get_pairs import fetch_pairs, sorted_bes
 from app.services.tft_api_fetcher.fetch_top_compositions import fetch_top_compositions
 
 settings = Settings()
+PLANNER_CODES_URL = (
+    f"{settings.tft_champion_url}/latest/plugins/rcp-be-lol-game-data/global/default/v1/"
+    "tftchampions-teamplanner.json"
+)
 
 async def generate_best_pairs(client: AsyncClient) -> dict[str, dict]:
     top_compositions_response, planner_codes_response = await asyncio.gather(
         client.get(f"{settings.tft_url}/tierlist/team-comps/"),
-        client.get(
-            f"{settings.tft_champion_url}/latest/plugins/rcp-be-lol-game-data/global/default/v1/tftchampions-teamplanner.json"
-        ),
+        client.get(PLANNER_CODES_URL),
     )
 
     top_compositions = fetch_top_compositions(top_compositions_response, planner_codes_response)
