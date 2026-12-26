@@ -86,9 +86,9 @@
       "planner_code": "023f03f241642e43043f442444000000TFTSet19",
       "tier_value": 1,
       "pairs": [
-        "Illbeats Trickshots",
         "True Damage Renegades",
-        "True Damage Hitmakers"
+        "Illbeats Trickshots",
+        "KDA Prodigies"
       ]
     },
     "Classical Encore": {
@@ -176,9 +176,9 @@
       "planner_code": "0240040841141541944a43243a000000TFTSet19",
       "tier_value": 1,
       "pairs": [
+        "KDA Choreographers",
         "Pentakill",
-        "Rock Swiftstrikers",
-        "Rock Trickshots"
+        "Rock Swiftstrikers"
       ]
     },
     "Illbeats Trickshots": {
@@ -275,7 +275,7 @@
       "pairs": [
         "Beach Pop Swiftstrikers",
         "True Damage Renegades",
-        "Tibbers! I Can't See the Stage"
+        "Beach Pop Choreographers"
       ]
     },
     "Pentakill Swiftstrikers": {
@@ -364,8 +364,8 @@
       "tier_value": 1,
       "pairs": [
         "Heartsteel Slayers",
-        "KDA Choreographers",
-        "Ionic Spark Hitmakers"
+        "Beach Pop Renegades",
+        "KDA Choreographers"
       ]
     },
     "True Damage Renegades": {
@@ -455,7 +455,7 @@
       "pairs": [
         "Beach Pop Swiftstrikers",
         "Illbeats Trickshots",
-        "Pentakill Trickshots"
+        "Beach Pop Choreographers"
       ]
     },
     "Beach Pop Juggernauts": {
@@ -544,7 +544,7 @@
       "tier_value": 0.8,
       "pairs": [
         "Classical Encore",
-        "KDA Choreographers",
+        "Heartsteel Slayers",
         "Synthwave Choreographers"
       ]
     },
@@ -633,8 +633,8 @@
       "planner_code": "0240740f41141241344a427438000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
-        "Illbeats Trickshots",
         "Beach Pop Swiftstrikers",
+        "Illbeats Trickshots",
         "Pentakill Trickshots"
       ]
     },
@@ -723,8 +723,8 @@
       "planner_code": "023e9400401405411412415441000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
-        "R&B Arcanists",
-        "Rock Swiftstrikers",
+        "Beach Pop Juggernauts",
+        "Ionic Spark Hitmakers",
         "Rock Trickshots"
       ]
     },
@@ -994,8 +994,8 @@
       "tier_value": 0.8,
       "pairs": [
         "Beach Pop Swiftstrikers",
-        "True Damage Renegades",
-        "Illbeats Trickshots"
+        "Illbeats Trickshots",
+        "True Damage Renegades"
       ]
     },
     "Composer Prodigies": {
@@ -1077,8 +1077,8 @@
       "tier_value": 0.8,
       "pairs": [
         "Beach Pop Swiftstrikers",
-        "Pentakill Arcanists",
-        "Tibbers! I Can't See the Stage"
+        "Beach Pop Choreographers",
+        "EDM Swiftstrikers"
       ]
     },
     "EDM Swiftstrikers": {
@@ -1166,9 +1166,9 @@
       "planner_code": "023ed3f0407427433438440444000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
-        "Illbeats Trickshots",
         "True Damage Renegades",
-        "True Damage Hitmakers"
+        "Illbeats Trickshots",
+        "Pentakill Trickshots"
       ]
     },
     "Gu Feng Hitmaker": {
@@ -1258,7 +1258,7 @@
       "pairs": [
         "Classical Encore",
         "Pentakill Swiftstrikers",
-        "Synthwave Choreographers"
+        "Heartsteel Slayers"
       ]
     },
     "Heartsteel": {
@@ -1347,8 +1347,8 @@
       "tier_value": 0.8,
       "pairs": [
         "Pentakill Swiftstrikers",
-        "Rock Swiftstrikers",
-        "Rock Trickshots"
+        "Jazz Renegades",
+        "R&B Arcanists"
       ]
     },
     "Heartsteel Managers": {
@@ -1437,7 +1437,7 @@
       "tier_value": 0.8,
       "pairs": [
         "Pentakill Swiftstrikers",
-        "Rock Swiftstrikers",
+        "Pentakill",
         "Rock Trickshots"
       ]
     },
@@ -1617,8 +1617,8 @@
       "tier_value": 0.8,
       "pairs": [
         "True Damage Renegades",
-        "Tibbers! I Can't See the Stage",
-        "True Damage Hitmakers"
+        "Pentakill Trickshots",
+        "Tibbers! I Can't See the Stage"
       ]
     },
     "Ionic Spark Hitmakers": {
@@ -1706,9 +1706,9 @@
       "planner_code": "023f03f33fd40440941a429433000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
-        "Classical Encore",
         "Pentakill Swiftstrikers",
-        "Synthwave Choreographers"
+        "Classical Encore",
+        "Heartsteel Slayers"
       ]
     },
     "Ionic Spark Renegades": {
@@ -1797,8 +1797,8 @@
       "tier_value": 0.8,
       "pairs": [
         "Classical Encore",
-        "KDA Choreographers",
-        "Synthwave Choreographers"
+        "Heartsteel Slayers",
+        "Heartsteel"
       ]
     },
     "Jazz Hitmakers": {
@@ -1886,9 +1886,9 @@
       "planner_code": "023f03f6400409415419429441000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
-        "Pentakill",
-        "Rock Swiftstrikers",
-        "Rock Trickshots"
+        "Heartsteel Slayers",
+        "KDA Choreographers",
+        "Rock Swiftstrikers"
       ]
     },
     "Jazz Renegades": {
@@ -1977,8 +1977,8 @@
       "tier_value": 0.8,
       "pairs": [
         "Heartsteel Slayers",
-        "Pentakill",
-        "KDA Choreographers"
+        "Heartsteel",
+        "Pentakill"
       ]
     },
     "Jazz Swiftstrikers": {
@@ -2068,8 +2068,8 @@
       "tier_value": 0.8,
       "pairs": [
         "True Damage Renegades",
-        "Pentakill Trickshots",
-        "True Damage Hitmakers"
+        "Beach Pop Choreographers",
+        "Pentakill Trickshots"
       ]
     },
     "KDA Choreographers": {
@@ -2249,7 +2249,7 @@
       "pairs": [
         "Beach Pop Swiftstrikers",
         "Illbeats Trickshots",
-        "Tibbers! I Can't See the Stage"
+        "Beach Pop Choreographers"
       ]
     },
     "KDA Trickshots": {
@@ -2338,7 +2338,7 @@
       "tier_value": 0.8,
       "pairs": [
         "Beach Pop Swiftstrikers",
-        "Lifeguard on Duty",
+        "Beach Pop Choreographers",
         "Tibbers! I Can't See the Stage"
       ]
     },
@@ -2428,8 +2428,8 @@
       "tier_value": 0.8,
       "pairs": [
         "Classical Encore",
-        "Jazz Hitmakers",
-        "Jazz Renegades"
+        "Gu Feng Hitmaker",
+        "Heartsteel Managers"
       ]
     },
     "Pentakill Arcanists": {
@@ -2517,7 +2517,7 @@
       "planner_code": "023f040340b41944742843a43f000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
-        "Hyperpop Arcanists",
+        "Beach Pop Choreographers",
         "Lifeguard on Duty",
         "True Damage Hitmakers"
       ]
@@ -2609,7 +2609,7 @@
       "tier_value": 0.8,
       "pairs": [
         "True Damage Renegades",
-        "Lifeguard on Duty",
+        "Jazz Swiftstrikers",
         "Tibbers! I Can't See the Stage"
       ]
     },
@@ -2699,8 +2699,8 @@
       "tier_value": 0.8,
       "pairs": [
         "Heartsteel Slayers",
-        "KDA Choreographers",
-        "Synthwave Choreographers"
+        "Beach Pop Renegades",
+        "Heartsteel"
       ]
     },
     "Rock Swiftstrikers": {
@@ -2789,8 +2789,8 @@
       "tier_value": 0.8,
       "pairs": [
         "Classical Encore",
-        "KDA Choreographers",
-        "Synthwave Choreographers"
+        "Heartsteel Slayers",
+        "Jazz Hitmakers"
       ]
     },
     "Rock Trickshots": {
@@ -2969,8 +2969,8 @@
       "tier_value": 0.8,
       "pairs": [
         "Beach Pop Swiftstrikers",
-        "Pentakill Arcanists",
-        "Tibbers! I Can't See the Stage"
+        "Beach Pop Choreographers",
+        "Pentakill Arcanists"
       ]
     },
     "Axe Crescendo": {
@@ -3058,9 +3058,9 @@
       "planner_code": "023f044940b44743043843f442000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
-        "KDA Trickshots",
-        "Punch Line",
-        "True Damage Hitmakers"
+        "He's Electric",
+        "Jazz Swiftstrikers",
+        "KDA Prodigies"
       ]
     },
     "Bite Marks": {
@@ -3148,9 +3148,9 @@
       "planner_code": "023f03f33fd40440942942d433000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
-        "Pentakill Trickshots",
-        "Punch Line",
-        "True Damage Hitmakers"
+        "Beach Pop Choreographers",
+        "KDA Trickshots",
+        "Pentakill Trickshots"
       ]
     },
     "Dancin' n' Prancin'": {
@@ -3330,7 +3330,7 @@
       "pairs": [
         "Beach Pop Swiftstrikers",
         "Illbeats Trickshots",
-        "Pentakill Trickshots"
+        "Beach Pop Choreographers"
       ]
     },
     "Lifeguard on Duty": {
@@ -3418,9 +3418,9 @@
       "planner_code": "023f244942442d42f430442445000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
-        "Punch Line",
+        "EDM Swiftstrikers",
         "Tibbers! I Can't See the Stage",
-        "True Damage Hitmakers"
+        "Pentakill Arcanists"
       ]
     },
     "Punch Line": {
@@ -3510,7 +3510,7 @@
       "pairs": [
         "Beach Pop Swiftstrikers",
         "Illbeats Trickshots",
-        "Lifeguard on Duty"
+        "EDM Swiftstrikers"
       ]
     },
     "Tibbers! I Can't See the Stage": {
@@ -3599,8 +3599,8 @@
       "tier_value": 0.8,
       "pairs": [
         "Illbeats Trickshots",
-        "Pentakill Trickshots",
-        "True Damage Hitmakers"
+        "Beach Pop Choreographers",
+        "Pentakill Trickshots"
       ]
     }
   },

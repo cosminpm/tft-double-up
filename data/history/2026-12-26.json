@@ -83,7 +83,7 @@
       ],
       "tier": "S",
       "play_style": "Slow Roll (6)",
-      "planner_code": "",
+      "planner_code": "023f03f241642e43043f442444000000TFTSet19",
       "tier_value": 1,
       "pairs": [
         "Illbeats Trickshots",
@@ -173,7 +173,7 @@
       ],
       "tier": "S",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "0240040841141541944a43243a000000TFTSet19",
       "tier_value": 1,
       "pairs": [
         "Pentakill",
@@ -270,7 +270,7 @@
       ],
       "tier": "S",
       "play_style": "Slow Roll (7)",
-      "planner_code": "",
+      "planner_code": "023f63fa40540a44742d435437000000TFTSet19",
       "tier_value": 1,
       "pairs": [
         "Beach Pop Swiftstrikers",
@@ -360,7 +360,7 @@
       ],
       "tier": "S",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "023f440040d41441944742d43f000000TFTSet19",
       "tier_value": 1,
       "pairs": [
         "Heartsteel Slayers",
@@ -450,7 +450,7 @@
       ],
       "tier": "S",
       "play_style": "Slow Roll (6)",
-      "planner_code": "",
+      "planner_code": "023f33fc3fe40344940f411421000000TFTSet19",
       "tier_value": 1,
       "pairs": [
         "Beach Pop Swiftstrikers",
@@ -540,7 +540,7 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "0244944742043043543743f442000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Classical Encore",
@@ -630,11 +630,11 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (6)",
-      "planner_code": "",
+      "planner_code": "0240740f41141241344a427438000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
-        "Beach Pop Swiftstrikers",
         "Illbeats Trickshots",
+        "Beach Pop Swiftstrikers",
         "Pentakill Trickshots"
       ]
     },
@@ -720,12 +720,12 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "023e9400401405411412415441000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "R&B Arcanists",
-        "Rock Trickshots",
-        "Rock Swiftstrikers"
+        "Rock Swiftstrikers",
+        "Rock Trickshots"
       ]
     },
     "Beach Pop Choreographers": {
@@ -810,11 +810,11 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (7)",
-      "planner_code": "",
+      "planner_code": "023e940141d42e43043943e442000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
-        "True Damage Renegades",
         "Illbeats Trickshots",
+        "True Damage Renegades",
         "True Damage Hitmakers"
       ]
     },
@@ -900,7 +900,7 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "0244940542042442f430441442000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Classical Encore",
@@ -990,7 +990,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (7)",
-      "planner_code": "",
+      "planner_code": "023ef3f73f840e41d43943d43e000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Beach Pop Swiftstrikers",
@@ -1073,7 +1073,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (7)",
-      "planner_code": "",
+      "planner_code": "023ee3f53f63fb3fc417418000000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Beach Pop Swiftstrikers",
@@ -1163,11 +1163,11 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (6)",
-      "planner_code": "",
+      "planner_code": "023ed3f0407427433438440444000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
-        "True Damage Renegades",
         "Illbeats Trickshots",
+        "True Damage Renegades",
         "True Damage Hitmakers"
       ]
     },
@@ -1253,7 +1253,7 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "023ed3ee3fb40644f41a43b43c000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Classical Encore",
@@ -1343,7 +1343,7 @@
       ],
       "tier": "A",
       "play_style": "Standard",
-      "planner_code": "",
+      "planner_code": "023ee3f13ff40e41141242843e000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Pentakill Swiftstrikers",
@@ -1433,7 +1433,7 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "023ee3f13fb3fc411412417418000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Pentakill Swiftstrikers",
@@ -1523,7 +1523,7 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "023f73f840140e41143943d43e000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Pentakill Swiftstrikers",
@@ -1613,7 +1613,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (5)",
-      "planner_code": "",
+      "planner_code": "0240141041642742d431434444000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "True Damage Renegades",
@@ -1703,7 +1703,7 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "023f03f33fd40440941a429433000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Classical Encore",
@@ -1793,7 +1793,7 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "023f03f33fd40444742042942d000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Classical Encore",
@@ -1883,7 +1883,7 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "023f03f6400409415419429441000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Pentakill",
@@ -1973,7 +1973,7 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "023ed3f33f440041441942042d000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Heartsteel Slayers",
@@ -2064,7 +2064,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (7)",
-      "planner_code": "",
+      "planner_code": "023f440041041e42842942d444000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "True Damage Renegades",
@@ -2154,7 +2154,7 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "023e93ec3fe40140340a412413000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Classical Encore",
@@ -2244,7 +2244,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (5)",
-      "planner_code": "",
+      "planner_code": "023ec3fc3fe40341241341c427000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Beach Pop Swiftstrikers",
@@ -2334,7 +2334,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (7)",
-      "planner_code": "",
+      "planner_code": "023f63fa40340a412413425435000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Beach Pop Swiftstrikers",
@@ -2424,7 +2424,7 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "0240140240b40d44b44743943f000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Classical Encore",
@@ -2514,7 +2514,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (6)",
-      "planner_code": "",
+      "planner_code": "023f040340b41944742843a43f000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Hyperpop Arcanists",
@@ -2605,7 +2605,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (7)",
-      "planner_code": "",
+      "planner_code": "023f63fa40240a43543943e43f000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "True Damage Renegades",
@@ -2695,7 +2695,7 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "023ed3f041942242d43243a43f000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Heartsteel Slayers",
@@ -2785,7 +2785,7 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "0244940d41444742043043f442000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Classical Encore",
@@ -2875,7 +2875,7 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "",
+      "planner_code": "023f841444742042d43643743f000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Classical Encore",
@@ -2965,7 +2965,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (7)",
-      "planner_code": "",
+      "planner_code": "023ea3f63fc40f41241a42643d000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Beach Pop Swiftstrikers",
@@ -3055,7 +3055,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (5)",
-      "planner_code": "",
+      "planner_code": "023f044940b44743043843f442000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "KDA Trickshots",
@@ -3145,7 +3145,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (5)",
-      "planner_code": "",
+      "planner_code": "023f03f33fd40440942942d433000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Pentakill Trickshots",
@@ -3235,7 +3235,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (5)",
-      "planner_code": "",
+      "planner_code": "023e93ec3fc3fe40341241341c000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Beach Pop Swiftstrikers",
@@ -3325,7 +3325,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (5)",
-      "planner_code": "",
+      "planner_code": "023fc40740f41141241344a426000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Beach Pop Swiftstrikers",
@@ -3415,7 +3415,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (6)",
-      "planner_code": "",
+      "planner_code": "023f244942442d42f430442445000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Punch Line",
@@ -3505,7 +3505,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (5)",
-      "planner_code": "",
+      "planner_code": "023ee3f13ff40e41141242843e000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Beach Pop Swiftstrikers",
@@ -3595,7 +3595,7 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (6)",
-      "planner_code": "",
+      "planner_code": "023f03f33fd404409411429433000000TFTSet19",
       "tier_value": 0.8,
       "pairs": [
         "Illbeats Trickshots",
@@ -4423,5 +4423,52 @@
     "tftitemnamedemolitionistspatulaitem": "https://raw.communitydragon.org/latest/game/assets/maps/particles/tft/tft3_item_demolitionist.png",
     "battlecast plating": "https://raw.communitydragon.org/latest/game/assets/maps/particles/tft/tft_item_battlecast.png",
     "time undilator": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft16_carouselofchaos_timeundiltor.png"
-  }
+  },
+  "changes": {
+    "days": 7,
+    "up": [
+      {
+        "name": "Classical Encore",
+        "tier": "S",
+        "old_tier": "A"
+      },
+      {
+        "name": "Pentakill Swiftstrikers",
+        "tier": "S",
+        "old_tier": "A"
+      }
+    ],
+    "down": [
+      {
+        "name": "Beach Pop Juggernauts",
+        "tier": "A",
+        "old_tier": "S"
+      },
+      {
+        "name": "EDM Bodyguards",
+        "tier": "A",
+        "old_tier": "S"
+      },
+      {
+        "name": "Synthwave Choreographers",
+        "tier": "A",
+        "old_tier": "S"
+      }
+    ],
+    "new": []
+  },
+  "weeks": [
+    {
+      "start": "2026-12-14",
+      "end": "2026-12-20"
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-13"
+    },
+    {
+      "start": "2026-11-30",
+      "end": "2026-12-06"
+    }
+  ]
 }
