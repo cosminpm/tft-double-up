@@ -2,7 +2,11 @@ from bs4 import BeautifulSoup, ResultSet
 from httpx import Response
 
 from app.config import Settings
-from app.services.tft_api_fetcher.fetch_extended_champs import composition_to_planner_code
+from app.services.tft_api_fetcher.fetch_extended_champs import (
+    composition_to_planner_code,
+    fetch_planner_composition,
+    get_tft_set,
+)
 from app.services.tft_api_fetcher.models.composition import Champion, Composition
 from app.services.tft_api_fetcher.models.planner_champ import PlannerChamp
 
@@ -10,27 +14,34 @@ settings = Settings()
 
 
 def fetch_top_compositions(
-    top_compositions_response: Response, planner_champs: dict[str, PlannerChamp], tft_set: str
+    top_compositions_response: Response, planner_codes_response: Response
 ) -> list[Composition]:
     """Fetch the top tier compositions in Team Fight Tactics and parse it as it comes in a html.
 
     Args:
     ----
         top_compositions_response (Response): The Response in HTML format of the top compositions.
-        planner_champs (dict[str, PlannerChamp]): Mapping of champion names to their corresponding
-            PlannerChamp objects, used to build the composition details.
-        tft_set (str): The TFT set identifier (e.g., "set10") to determine which version of the
-            game data is being parsed.
+        planner_codes_response (Response): The Raw Dragon API response with the planner code of
+            each champion, by TFT set.
 
     Returns:
     -------
-        list[Composition]: A list of parsed top-tier team compositions.
+        list[Composition]: A list of parsed top-tier team compositions. Their planner codes are
+            empty if the TFT set being played is not in the planner response.
 
     """
     html_content = top_compositions_response.content.decode("utf-8", errors="ignore")
     soup: BeautifulSoup = BeautifulSoup(html_content, "html.parser")
 
     compositions: list[Composition] = parse_soup(soup)
+    champion_names: set[str] = {
+        champion.name for composition in compositions for champion in composition.champions
+    }
+    tft_set: str | None = get_tft_set(planner_codes_response, champion_names)
+    if tft_set is None:
+        return compositions
+
+    planner_champs = fetch_planner_composition(planner_codes_response, tft_set)
     return build_planner_codes(compositions, planner_champs, tft_set)
 
 

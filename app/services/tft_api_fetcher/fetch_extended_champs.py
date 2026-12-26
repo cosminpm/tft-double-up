@@ -1,32 +1,56 @@
 from httpx import Response
+from loguru import logger
 
 from app.services.tft_api_fetcher.models.composition import Composition
 from app.services.tft_api_fetcher.models.planner_champ import PlannerChamp
+from app.utils.consts import MIN_SET_MATCH
 from app.utils.normalize import normalize_champ_name
 
 
-def get_tft_set(response: Response) -> str:
-    """Get TFT Set name given the response from the Raw Dragon API."""
-    return next(iter(response.json().keys()))  # type: ignore[no-any-return]
+def get_tft_set(response: Response, champion_names: set[str]) -> str | None:
+    """Get the TFT set the given champions belong to.
+
+    The Raw Dragon API lists several sets at once and may not have the newest one yet, so the
+    set is chosen by how many of the champions it contains.
+
+    Args:
+    ----
+        response (Response): Raw Dragon API response
+        champion_names (set[str]): Normalized names of the champions in the top compositions.
+
+    Returns:
+    -------
+        str | None: The set name, for example TFTSet17, or None if no set matches the champions.
+
+    """
+    matches: dict[str, int] = {
+        tft_set: len(
+            champion_names & {normalize_champ_name(champ["display_name"]) for champ in champs}
+        )
+        for tft_set, champs in response.json().items()
+    }
+    best_set = max(matches, key=lambda tft_set: matches[tft_set], default=None)
+    if best_set is None or matches[best_set] < MIN_SET_MATCH * max(len(champion_names), 1):
+        logger.warning(f"No TFT set matches the current champions, planner codes empty: {matches}")
+        return None
+    return best_set
 
 
-def fetch_planner_composition(response: Response) -> dict[str, PlannerChamp]:
+def fetch_planner_composition(response: Response, tft_set: str) -> dict[str, PlannerChamp]:
     """Fetch the planner code for each champion, for example 21a.
 
     Args:
     ----
         response (Response): Raw Dragon API response
+        tft_set (str): The TFT set to read the champions from, for example TFTSet17
 
-    Returns: dict[str, PlannerChamp]
+    Returns:
+    -------
+        dict[str, PlannerChamp]
 
     """
-    current_tft_set: str = get_tft_set(response)
-
-    json_data = response.json()
-    tft_set = json_data[current_tft_set]
-
     tft_characters: dict[str, PlannerChamp] = {}
-    for character in tft_set:
+    for character in response.json()[tft_set]:
         planner_champ: PlannerChamp = PlannerChamp(
             name=normalize_champ_name(character["display_name"]),
             planner_code=character["team_planner_code"],

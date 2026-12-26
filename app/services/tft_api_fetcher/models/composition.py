@@ -70,13 +70,15 @@ class Composition(BaseModel):
     def compare_composition_similarity(self, composition: "Composition") -> int:
         return -len(self.champions & composition.champions)
 
+    # Compare by name and champions: planner codes can be incomplete, so two different
+    # compositions may share one.
     def __hash__(self):
-        return hash(self.planner_code)
+        return hash((self.name, frozenset(self.champions)))
 
     def __eq__(self, other):
         if not isinstance(other, Composition):
             return False
-        return self.planner_code == other.planner_code
+        return self.name == other.name and set(self.champions) == set(other.champions)
 
     def __lt__(self, other: "Composition"):
         tier_order = {"S": 0, "A": 1, "B": 2, "C": 3, "D": 4, "F": 5}
