@@ -1,10 +1,12 @@
 import asyncio
 import json
+import sys
 from datetime import date
 from pathlib import Path
 
 from httpx import AsyncClient, Timeout
 
+from app.services.tft_api_fetcher.check_data import find_problems
 from app.services.tft_api_fetcher.fetch_best_pairs import generate_best_pairs
 from app.services.tft_api_fetcher.fetch_changes import fetch_changes
 from app.services.tft_api_fetcher.fetch_champion_weapon_images import fetch_champion_weapon_images
@@ -31,6 +33,9 @@ async def main():
             "item_components": item_components,
             "item_images": item_images,
         }
+
+        if problems := find_problems(new_data):
+            sys.exit("The data was not published, it looks wrong: " + "; ".join(problems))
 
         if CURRENT_FILE.exists():
             with CURRENT_FILE.open("r", encoding="utf-8") as f:

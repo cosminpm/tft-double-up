@@ -38,3 +38,8 @@ jobs:
           else
             echo "No changes detected"
           fi
+
+      - name: Check the planner codes
+        run: python scripts/check_codes.py
+        env:
+          PYTHONPATH: ${{ github.workspace }}
