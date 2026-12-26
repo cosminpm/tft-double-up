@@ -31,7 +31,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
-          git add data/current.json data/history
+          git add data/current.json data/history data/weeks
           if [ -n "$(git status --porcelain)" ]; then
             git commit -m "Update TFT data $(date +'%Y-%m-%d')"
             git push origin HEAD
