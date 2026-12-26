@@ -1,9 +1,9 @@
 from types import SimpleNamespace
 
-from app.services.tft_api_fetcher.fetch_extended_champs import get_tft_set
+from app.services.tft_api_fetcher.fetch_extended_champs import fetch_planner_numbers, get_tft_set
 from app.services.tft_api_fetcher.fetch_get_pairs import fetch_pairs, sorted_best_pairs
 from app.services.tft_api_fetcher.fetch_top_compositions import fetch_top_compositions
-from app.services.tft_api_fetcher.models.composition import Champion, Composition
+from app.services.tft_api_fetcher.models.composition import Champion, Composition, Item
 
 
 def planner_response(**sets):
@@ -31,14 +31,21 @@ def page_response(comps):
     return SimpleNamespace(content=html.encode())
 
 
-def comp(name, *champs, planner_code=""):
+def comp(name, *champs, carry=None):
+    items = [Item(name="deathblade"), Item(name="infinity edge")]
     return Composition(
         name=name,
         tier="A",
         play_style="Fast 8",
-        champions={Champion(name=champ, tier="1") for champ in champs},
-        planner_code=planner_code,
+        champions={
+            Champion(name=champ, tier="1", items=items if champ == carry else [])
+            for champ in champs
+        },
     )
+
+
+def pairs_by_name(comps):
+    return {c.name: {pair.name for pair in pairs} for c, pairs in fetch_pairs(comps).items()}
 
 
 def test_comps_with_the_same_planner_code_are_all_kept():
@@ -57,20 +64,21 @@ def test_comps_with_the_same_name_are_all_kept():
 
     assert set(result) == {"One", "One (2)", "Two"}
     assert set(result["Two"]["pairs"]) == {"One", "One (2)"}
+    assert all(c["name"] == key for key, c in result.items())
 
 
 def test_set_is_the_one_with_the_champions_not_the_first():
-    response = planner_response(TFTSet17=["Ahri", "Bard"], TFTSet18=["Ahri", "Kai'Sa", "Ekko"])
+    numbers = {"TFTSet17": {"ahri": 1, "bard": 2}, "TFTSet18": {"ahri": 1, "kaisa": 2, "ekko": 3}}
 
-    assert get_tft_set(response, {"ahri", "kaisa", "ekko"}) == "TFTSet18"
-    assert get_tft_set(response, {"ahri", "bard"}) == "TFTSet17"
+    assert get_tft_set(numbers, {"ahri", "kaisa", "ekko"}) == "TFTSet18"
+    assert get_tft_set(numbers, {"ahri", "bard"}) == "TFTSet17"
 
 
 def test_no_set_when_the_current_one_is_missing():
-    response = planner_response(TFTSet17=["Ahri", "Bard"], TFTSet18=["Ahri", "Ekko"])
+    numbers = {"TFTSet17": {"ahri": 1, "bard": 2}, "TFTSet18": {"ahri": 1, "ekko": 2}}
 
-    assert get_tft_set(response, {"ahri", "zoe", "jinx"}) is None
-    assert get_tft_set(planner_response(), {"ahri"}) is None
+    assert get_tft_set(numbers, {"ahri", "zoe", "jinx"}) is None
+    assert get_tft_set({}, {"ahri"}) is None
 
 
 def test_planner_codes_use_the_matching_set():
@@ -84,9 +92,59 @@ def test_planner_codes_use_the_matching_set():
 
 
 def test_planner_codes_are_empty_when_the_set_is_missing():
-    page = page_response({"One": ["Zoe"], "Two": ["Jinx"]})
+    page = page_response({"One": ["Unknown"], "Two": ["New Champion"]})
 
     comps = fetch_top_compositions(page, planner_response(TFTSet17=["Ahri", "Bard"]))
 
     assert [c.name for c in comps] == ["One", "Two"]
     assert {c.planner_code for c in comps} == {""}
+
+
+def test_comps_sharing_a_carry_are_not_paired():
+    comps = [
+        comp("One", "ahri", "bard", carry="ahri"),
+        comp("Two", "ahri", "ekko", carry="ahri"),
+        comp("Three", "zoe"),
+    ]
+
+    assert pairs_by_name(comps) == {"One": {"Three"}, "Two": {"Three"}, "Three": {"One", "Two"}}
+
+
+def test_a_champion_that_is_a_carry_in_only_one_comp_also_counts():
+    carry, plain = comp("One", "ahri", "bard", carry="ahri"), comp("Two", "ahri", "ekko")
+
+    assert pairs_by_name([carry, plain]) == {"One": set(), "Two": set()}
+    assert pairs_by_name([plain, carry]) == {"One": set(), "Two": set()}
+
+
+def test_comps_sharing_more_than_two_champions_are_not_paired():
+    comps = [
+        comp("One", "ahri", "bard", "ekko"),
+        comp("Two", "ahri", "bard", "ekko", "zoe"),
+        comp("Three", "ahri", "bard"),
+    ]
+
+    assert pairs_by_name(comps) == {"One": {"Three"}, "Two": {"Three"}, "Three": {"One", "Two"}}
+
+
+def test_a_comp_without_valid_pairs_is_kept():
+    comps = [comp("One", "ahri", carry="ahri"), comp("Two", "ahri", carry="ahri")]
+
+    result = sorted_best_pairs(fetch_pairs(comps))
+
+    assert {name: c["pairs"] for name, c in result.items()} == {"One": [], "Two": []}
+
+
+def test_set_19_codes_come_from_the_fallback():
+    page = page_response({"One": ["Akali K/DA", "Dr. Mundo", "Zoe"]})
+
+    [one] = fetch_top_compositions(page, planner_response(TFTSet18=["Ahri", "Bard"]))
+
+    assert one.planner_code == "02" + "3ec3fb445".ljust(30, "0") + "TFTSet19"
+
+
+def test_numbers_from_the_api_win_over_the_fallback():
+    numbers = fetch_planner_numbers(planner_response(TFTSet19=["Ahri"]))["TFTSet19"]
+
+    assert numbers["ahri"] == 1
+    assert numbers["zoe"] == 1093
