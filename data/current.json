@@ -4423,5 +4423,38 @@
     "tftitemnamedemolitionistspatulaitem": "https://raw.communitydragon.org/latest/game/assets/maps/particles/tft/tft3_item_demolitionist.png",
     "battlecast plating": "https://raw.communitydragon.org/latest/game/assets/maps/particles/tft/tft_item_battlecast.png",
     "time undilator": "https://raw.communitydragon.org/latest/game/assets/maps/tft/icons/items/hexcore/tft16_carouselofchaos_timeundiltor.png"
+  },
+  "changes": {
+    "days": 7,
+    "up": [
+      {
+        "name": "Classical Encore",
+        "tier": "S",
+        "old_tier": "A"
+      },
+      {
+        "name": "Pentakill Swiftstrikers",
+        "tier": "S",
+        "old_tier": "A"
+      }
+    ],
+    "down": [
+      {
+        "name": "Beach Pop Juggernauts",
+        "tier": "A",
+        "old_tier": "S"
+      },
+      {
+        "name": "EDM Bodyguards",
+        "tier": "A",
+        "old_tier": "S"
+      },
+      {
+        "name": "Synthwave Choreographers",
+        "tier": "A",
+        "old_tier": "S"
+      }
+    ],
+    "new": []
   }
 }
