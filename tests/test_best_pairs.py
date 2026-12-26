@@ -44,6 +44,15 @@ def comp(name, *champs, carry=None):
     )
 
 
+def styled_comp(name, tier, play_style, *items):
+    champion = Champion(name=name, tier="1", items=[Item(name=item) for item in items])
+    return Composition(name=name, tier=tier, play_style=play_style, champions={champion})
+
+
+def best_pairs_of(first, *others):
+    return [pair.name for pair in fetch_pairs([first, *others], top_n=2)[first]]
+
+
 def pairs_by_name(comps):
     return {c.name: {pair.name for pair in pairs} for c, pairs in fetch_pairs(comps).items()}
 
@@ -125,6 +134,33 @@ def test_comps_sharing_more_than_two_champions_are_not_paired():
     ]
 
     assert pairs_by_name(comps) == {"One": {"Three"}, "Two": {"Three"}, "Three": {"One", "Two"}}
+
+
+def test_pairs_that_share_fewer_items_go_first():
+    first = styled_comp("first", "A", "Fast 8", "deathblade", "deathblade", "infinity edge")
+    others = [
+        styled_comp("same", "A", "Fast 8", "deathblade", "deathblade", "infinity edge"),
+        styled_comp("one", "A", "Fast 8", "deathblade", "blue buff", "blue buff"),
+        styled_comp("two", "A", "Fast 8", "deathblade", "deathblade", "blue buff"),
+    ]
+
+    assert best_pairs_of(first, *others) == ["one", "two"]
+    assert best_pairs_of(first, *reversed(others)) == ["one", "two"]
+
+
+def test_items_matter_less_than_the_champions_tier_and_play_style():
+    first = styled_comp("first", "S", "Slow Roll (6)", "deathblade", "infinity edge")
+    repeated = styled_comp("repeated", "S", "Slow Roll (6)", "blue buff")
+    repeated.champions.add(Champion(name="ahri", tier="1"))
+    first.champions.add(Champion(name="ahri", tier="1"))
+    same_tier = styled_comp("same tier", "S", "Slow Roll (6)", "deathblade", "infinity edge")
+    same_style = styled_comp("same style", "A", "Slow Roll (7)", "deathblade", "infinity edge")
+    other_style = styled_comp("other style", "S", "Fast 8", "blue buff")
+    low_tier = styled_comp("low tier", "B", "Slow Roll (5)", "blue buff")
+
+    assert best_pairs_of(first, repeated, same_style, same_tier) == ["same tier", "same style"]
+    assert best_pairs_of(first, other_style, same_style) == ["same style", "other style"]
+    assert best_pairs_of(first, low_tier, other_style) == ["other style", "low tier"]
 
 
 def test_a_comp_without_valid_pairs_is_kept():

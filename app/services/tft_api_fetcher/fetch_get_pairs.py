@@ -1,10 +1,11 @@
 import heapq
+from collections import Counter
 
 from app.services.tft_api_fetcher.models.composition import Composition
 from app.services.tft_api_fetcher.models.response.best_pairs_model import (
     CompositionSortedByChampionTier,
 )
-from app.utils.consts import NUMBER_OF_COLLISIONS, TIER_ORDER
+from app.utils.consts import NUMBER_OF_COLLISIONS, SAME_PLAY_STYLE_SCORE, TIER_ORDER
 
 
 def fetch_pairs(comps: list[Composition], top_n: int = 3) -> dict[Composition, list[Composition]]:
@@ -28,27 +29,37 @@ def fetch_pairs(comps: list[Composition], top_n: int = 3) -> dict[Composition, l
 
     def reroll_vs_fast_8(c1: Composition, c2: Composition) -> float:
         if "Roll" in c2.play_style and "Roll" in c1.play_style:
-            return 1
+            return SAME_PLAY_STYLE_SCORE
         if "Roll" not in c2.play_style and "Roll" not in c1.play_style:
-            return 1
+            return SAME_PLAY_STYLE_SCORE
         return 0
 
-    def total_pair_score(c1: Composition, c2: Composition) -> float:
-        """Combine all valid scoring factors. If any return -1 → skip pair."""
+    def shared_items(c1: Composition, c2: Composition) -> int:
+        return (item_count(c1) & item_count(c2)).total()
+
+    def total_pair_score(c1: Composition, c2: Composition) -> tuple[float, int] | None:
+        """Combine all valid scoring factors. If any return -1 → skip pair.
+
+        The shared items only decide between pairs that are otherwise equally good.
+        """
         collisions = number_of_collisions(c1, c2)
         tiers = last_b_tiers(c1, c2)
         if -1 in (collisions, tiers):
-            return -1
-        return sum([collisions * 100, tiers * 10, reroll_vs_fast_8(c1, c2)])
+            return None
+        score = sum([collisions * 100, tiers * 10, reroll_vs_fast_8(c1, c2)])
+        # Without rounding, equally good pairs can differ in the last decimal
+        return round(score, 6), -shared_items(c1, c2)
 
     # Every composition is kept, even if no other one is a valid pair for it
-    result: dict[Composition, list[tuple[float, Composition]]] = {comp: [] for comp in comps}
+    result: dict[Composition, list[tuple[tuple[float, int], Composition]]] = {
+        comp: [] for comp in comps
+    }
 
     for i, comp_1 in enumerate(comps):
         for j in range(i + 1, len(comps)):
             comp_2 = comps[j]
             score = total_pair_score(comp_1, comp_2)
-            if score == -1:
+            if score is None:
                 continue
 
             heapq.heappush(result[comp_1], (score, comp_2))
@@ -60,11 +71,16 @@ def fetch_pairs(comps: list[Composition], top_n: int = 3) -> dict[Composition, l
                 heapq.heappop(result[comp_2])
 
     final_result: dict[Composition, list[Composition]] = {
-        comp: [comp_obj for _, comp_obj in sorted(heap, key=lambda x: -x[0])]
+        comp: [comp_obj for _, comp_obj in sorted(heap, key=lambda x: x[0], reverse=True)]
         for comp, heap in result.items()
     }
 
     return final_result
+
+
+def item_count(comp: Composition) -> Counter[str]:
+    """Count the finished items a composition needs."""
+    return Counter(item.name for champion in comp.champions for item in champion.items)
 
 
 def sorted_best_pairs(raw_pairs: dict[Composition, list[Composition]]) -> dict[str, dict]:
