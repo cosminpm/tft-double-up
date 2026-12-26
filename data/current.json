@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "best_pairs": {
-    "02030000000000000000000000000000TFTSet17": {
+    "Beach Pop Swiftstrikers": {
       "name": "Beach Pop Swiftstrikers",
       "champions": [
         {
@@ -83,15 +83,15 @@
       ],
       "tier": "S",
       "play_style": "Slow Roll (6)",
-      "planner_code": "02030000000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 1,
       "pairs": [
-        "0201102002b000000000000000000000TFTSet17",
-        "02010031050000000000000000000000TFTSet17",
-        "02042001000000000000000000000000TFTSet17"
+        "Illbeats Trickshots",
+        "True Damage Renegades",
+        "True Damage Hitmakers"
       ]
     },
-    "02023034000000000000000000000000TFTSet17": {
+    "Classical Encore": {
       "name": "Classical Encore",
       "champions": [
         {
@@ -173,15 +173,15 @@
       ],
       "tier": "S",
       "play_style": "Fast 8",
-      "planner_code": "02023034000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 1,
       "pairs": [
-        "0201704e000000000000000000000000TFTSet17",
-        "0205002d000000000000000000000000TFTSet17",
-        "0202d000000000000000000000000000TFTSet17"
+        "Pentakill",
+        "Rock Swiftstrikers",
+        "Rock Trickshots"
       ]
     },
-    "0201102002b000000000000000000000TFTSet17": {
+    "Illbeats Trickshots": {
       "name": "Illbeats Trickshots",
       "champions": [
         {
@@ -270,15 +270,15 @@
       ],
       "tier": "S",
       "play_style": "Slow Roll (7)",
-      "planner_code": "0201102002b000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 1,
       "pairs": [
-        "02030000000000000000000000000000TFTSet17",
-        "02010031050000000000000000000000TFTSet17",
-        "02010035012000000000000000000000TFTSet17"
+        "Beach Pop Swiftstrikers",
+        "True Damage Renegades",
+        "Tibbers! I Can't See the Stage"
       ]
     },
-    "0201c000000000000000000000000000TFTSet17": {
+    "Pentakill Swiftstrikers": {
       "name": "Pentakill Swiftstrikers",
       "champions": [
         {
@@ -360,15 +360,15 @@
       ],
       "tier": "S",
       "play_style": "Fast 8",
-      "planner_code": "0201c000000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 1,
       "pairs": [
-        "0200e000000000000000000000000000TFTSet17",
-        "02031020042000000000000000000000TFTSet17",
-        "02010035012001000000000000000000TFTSet17"
+        "Heartsteel Slayers",
+        "KDA Choreographers",
+        "Ionic Spark Hitmakers"
       ]
     },
-    "02010031050000000000000000000000TFTSet17": {
+    "True Damage Renegades": {
       "name": "True Damage Renegades",
       "champions": [
         {
@@ -450,15 +450,15 @@
       ],
       "tier": "S",
       "play_style": "Slow Roll (6)",
-      "planner_code": "02010031050000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 1,
       "pairs": [
-        "02030000000000000000000000000000TFTSet17",
-        "0201102002b000000000000000000000TFTSet17",
-        "0201702002b000000000000000000000TFTSet17"
+        "Beach Pop Swiftstrikers",
+        "Illbeats Trickshots",
+        "Pentakill Trickshots"
       ]
     },
-    "0205002d02b000000000000000000000TFTSet17": {
+    "Beach Pop Juggernauts": {
       "name": "Beach Pop Juggernauts",
       "champions": [
         {
@@ -540,15 +540,15 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "0205002d02b000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02023034000000000000000000000000TFTSet17",
-        "02031020042000000000000000000000TFTSet17",
-        "02011042000000000000000000000000TFTSet17"
+        "Classical Encore",
+        "KDA Choreographers",
+        "Synthwave Choreographers"
       ]
     },
-    "0202c042034000000000000000000000TFTSet17": {
+    "EDM Bodyguards": {
       "name": "EDM Bodyguards",
       "champions": [
         {
@@ -630,15 +630,15 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (6)",
-      "planner_code": "0202c042034000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02030000000000000000000000000000TFTSet17",
-        "0201102002b000000000000000000000TFTSet17",
-        "0201102002b000000000000000000000TFTSet17"
+        "Beach Pop Swiftstrikers",
+        "Illbeats Trickshots",
+        "Pentakill Trickshots"
       ]
     },
-    "02011042000000000000000000000000TFTSet17": {
+    "Synthwave Choreographers": {
       "name": "Synthwave Choreographers",
       "champions": [
         {
@@ -720,15 +720,15 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "02011042000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02000000000000000000000000000000TFTSet17",
-        "0202d000000000000000000000000000TFTSet17",
-        "0205002d000000000000000000000000TFTSet17"
+        "R&B Arcanists",
+        "Rock Trickshots",
+        "Rock Swiftstrikers"
       ]
     },
-    "02000000000000000000000000000000TFTSet17": {
+    "Beach Pop Choreographers": {
       "name": "Beach Pop Choreographers",
       "champions": [
         {
@@ -810,15 +810,15 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (7)",
-      "planner_code": "02000000000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02030000000000000000000000000000TFTSet17",
-        "0201102002b000000000000000000000TFTSet17",
-        "02010031050000000000000000000000TFTSet17"
+        "True Damage Renegades",
+        "Illbeats Trickshots",
+        "True Damage Hitmakers"
       ]
     },
-    "0205001102d000000000000000000000TFTSet17": {
+    "Beach Pop Renegades": {
       "name": "Beach Pop Renegades",
       "champions": [
         {
@@ -900,15 +900,15 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "0205001102d000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02023034000000000000000000000000TFTSet17",
-        "0201c000000000000000000000000000TFTSet17",
-        "02000000000000000000000000000000TFTSet17"
+        "Classical Encore",
+        "Pentakill Swiftstrikers",
+        "R&B Arcanists"
       ]
     },
-    "0200e000000000000000000000000000TFTSet17": {
+    "Choreography Slayers": {
       "name": "Choreography Slayers",
       "champions": [
         {
@@ -990,15 +990,98 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (7)",
-      "planner_code": "0200e000000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "0201102002b000000000000000000000TFTSet17",
-        "0201c000000000000000000000000000TFTSet17",
-        "02010031050000000000000000000000TFTSet17"
+        "Beach Pop Swiftstrikers",
+        "True Damage Renegades",
+        "Illbeats Trickshots"
       ]
     },
-    "0202c000000000000000000000000000TFTSet17": {
+    "Composer Prodigies": {
+      "name": "Composer Prodigies",
+      "champions": [
+        {
+          "name": "lux",
+          "items": [],
+          "tier": "2",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "braum",
+          "items": [],
+          "tier": "3",
+          "is_3_star": true,
+          "is_carry": false
+        },
+        {
+          "name": "ekko",
+          "items": [
+            {
+              "name": "gargoyle stoneplate"
+            },
+            {
+              "name": "sunfire cape"
+            },
+            {
+              "name": "warmogs armor"
+            }
+          ],
+          "tier": "3",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "malzahar",
+          "items": [
+            {
+              "name": "jeweled gauntlet"
+            },
+            {
+              "name": "rabadons deathcap"
+            },
+            {
+              "name": "strikers flail"
+            }
+          ],
+          "tier": "3",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "alune",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "dr mundo",
+          "items": [],
+          "tier": "5",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "baron nashor",
+          "items": [],
+          "tier": "7",
+          "is_3_star": false,
+          "is_carry": false
+        }
+      ],
+      "tier": "A",
+      "play_style": "Slow Roll (7)",
+      "planner_code": "",
+      "tier_value": 0.8,
+      "pairs": [
+        "Beach Pop Swiftstrikers",
+        "Pentakill Arcanists",
+        "Tibbers! I Can't See the Stage"
+      ]
+    },
+    "EDM Swiftstrikers": {
       "name": "EDM Swiftstrikers",
       "champions": [
         {
@@ -1080,15 +1163,15 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (6)",
-      "planner_code": "0202c000000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02010031050000000000000000000000TFTSet17",
-        "0201102002b000000000000000000000TFTSet17",
-        "02042001000000000000000000000000TFTSet17"
+        "True Damage Renegades",
+        "Illbeats Trickshots",
+        "True Damage Hitmakers"
       ]
     },
-    "0200103f000000000000000000000000TFTSet17": {
+    "Gu Feng Hitmaker": {
       "name": "Gu Feng Hitmaker",
       "champions": [
         {
@@ -1170,15 +1253,15 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "0200103f000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02023034000000000000000000000000TFTSet17",
-        "0201c000000000000000000000000000TFTSet17",
-        "02011042000000000000000000000000TFTSet17"
+        "Classical Encore",
+        "Pentakill Swiftstrikers",
+        "Synthwave Choreographers"
       ]
     },
-    "0203e042000000000000000000000000TFTSet17": {
+    "Heartsteel": {
       "name": "Heartsteel",
       "champions": [
         {
@@ -1260,15 +1343,15 @@
       ],
       "tier": "A",
       "play_style": "Standard",
-      "planner_code": "0203e042000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02030000000000000000000000000000TFTSet17",
-        "0201102002b000000000000000000000TFTSet17",
-        "0201c000000000000000000000000000TFTSet17"
+        "Pentakill Swiftstrikers",
+        "Rock Swiftstrikers",
+        "Rock Trickshots"
       ]
     },
-    "02042000000000000000000000000000TFTSet17": {
+    "Heartsteel Managers": {
       "name": "Heartsteel Managers",
       "champions": [
         {
@@ -1350,15 +1433,105 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "02042000000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "0201c000000000000000000000000000TFTSet17",
-        "0205002d000000000000000000000000TFTSet17",
-        "0202d000000000000000000000000000TFTSet17"
+        "Pentakill Swiftstrikers",
+        "Rock Swiftstrikers",
+        "Rock Trickshots"
       ]
     },
-    "02030033000000000000000000000000TFTSet17": {
+    "Heartsteel Slayers": {
+      "name": "Heartsteel Slayers",
+      "champions": [
+        {
+          "name": "kayn",
+          "items": [],
+          "tier": "1",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "camille",
+          "items": [],
+          "tier": "2",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "briar",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "ksante",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "viego",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "garen",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "yasuo",
+          "items": [
+            {
+              "name": "bloodthirster"
+            },
+            {
+              "name": "steraks gage"
+            },
+            {
+              "name": "titans resolve"
+            }
+          ],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": true
+        },
+        {
+          "name": "yone",
+          "items": [
+            {
+              "name": "bloodthirster"
+            },
+            {
+              "name": "steraks gage"
+            },
+            {
+              "name": "titans resolve"
+            }
+          ],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": true
+        }
+      ],
+      "tier": "A",
+      "play_style": "Fast 8",
+      "planner_code": "",
+      "tier_value": 0.8,
+      "pairs": [
+        "Pentakill Swiftstrikers",
+        "R&B Arcanists",
+        "Rock Swiftstrikers"
+      ]
+    },
+    "Hyperpop Arcanists": {
       "name": "Hyperpop Arcanists",
       "champions": [
         {
@@ -1440,15 +1613,15 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (5)",
-      "planner_code": "02030033000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02010031050000000000000000000000TFTSet17",
-        "02010035012000000000000000000000TFTSet17",
-        "02042001000000000000000000000000TFTSet17"
+        "True Damage Renegades",
+        "Tibbers! I Can't See the Stage",
+        "True Damage Hitmakers"
       ]
     },
-    "02010035012001000000000000000000TFTSet17": {
+    "Ionic Spark Hitmakers": {
       "name": "Ionic Spark Hitmakers",
       "champions": [
         {
@@ -1530,15 +1703,15 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "02010035012001000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02023034000000000000000000000000TFTSet17",
-        "0201c000000000000000000000000000TFTSet17",
-        "02011042000000000000000000000000TFTSet17"
+        "Classical Encore",
+        "Pentakill Swiftstrikers",
+        "Synthwave Choreographers"
       ]
     },
-    "0201003502d000000000000000000000TFTSet17": {
+    "Ionic Spark Renegades": {
       "name": "Ionic Spark Renegades",
       "champions": [
         {
@@ -1620,15 +1793,15 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "0201003502d000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02023034000000000000000000000000TFTSet17",
-        "02031020042000000000000000000000TFTSet17",
-        "02011042000000000000000000000000TFTSet17"
+        "Classical Encore",
+        "KDA Choreographers",
+        "Synthwave Choreographers"
       ]
     },
-    "02012000000000000000000000000000TFTSet17": {
+    "Jazz Hitmakers": {
       "name": "Jazz Hitmakers",
       "champions": [
         {
@@ -1710,15 +1883,15 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "02012000000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "0201704e000000000000000000000000TFTSet17",
-        "0205002d000000000000000000000000TFTSet17",
-        "0202d000000000000000000000000000TFTSet17"
+        "Pentakill",
+        "Rock Swiftstrikers",
+        "Rock Trickshots"
       ]
     },
-    "0201001c02d000000000000000000000TFTSet17": {
+    "Jazz Renegades": {
       "name": "Jazz Renegades",
       "champions": [
         {
@@ -1800,15 +1973,106 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "0201001c02d000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "0200e000000000000000000000000000TFTSet17",
-        "0201704e000000000000000000000000TFTSet17",
-        "02031020042000000000000000000000TFTSet17"
+        "Heartsteel Slayers",
+        "Pentakill",
+        "KDA Choreographers"
       ]
     },
-    "02031020042000000000000000000000TFTSet17": {
+    "Jazz Swiftstrikers": {
+      "name": "Jazz Swiftstrikers",
+      "champions": [
+        {
+          "name": "kobuko",
+          "items": [],
+          "tier": "1",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "sett",
+          "items": [],
+          "tier": "1",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "ziggs",
+          "items": [],
+          "tier": "1",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "bard",
+          "items": [
+            {
+              "name": "guinsoos rageblade"
+            },
+            {
+              "name": "rabadons deathcap"
+            }
+          ],
+          "tier": "3",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "galio",
+          "items": [
+            {
+              "name": "gargoyle stoneplate"
+            },
+            {
+              "name": "spirit visage"
+            },
+            {
+              "name": "warmogs armor"
+            }
+          ],
+          "tier": "3",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "swain",
+          "items": [],
+          "tier": "3",
+          "is_3_star": true,
+          "is_carry": false
+        },
+        {
+          "name": "shyvana",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "nunu",
+          "items": [
+            {
+              "name": "morellonomicon"
+            }
+          ],
+          "tier": "5",
+          "is_3_star": false,
+          "is_carry": false
+        }
+      ],
+      "tier": "A",
+      "play_style": "Slow Roll (7)",
+      "planner_code": "",
+      "tier_value": 0.8,
+      "pairs": [
+        "True Damage Renegades",
+        "Pentakill Trickshots",
+        "True Damage Hitmakers"
+      ]
+    },
+    "KDA Choreographers": {
       "name": "KDA Choreographers",
       "champions": [
         {
@@ -1890,15 +2154,15 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "02031020042000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02023034000000000000000000000000TFTSet17",
-        "0201c000000000000000000000000000TFTSet17",
-        "0202d000000000000000000000000000TFTSet17"
+        "Classical Encore",
+        "Pentakill Swiftstrikers",
+        "Rock Trickshots"
       ]
     },
-    "02031042000000000000000000000000TFTSet17": {
+    "KDA Prodigies": {
       "name": "KDA Prodigies",
       "champions": [
         {
@@ -1980,15 +2244,15 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (5)",
-      "planner_code": "02031042000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02030000000000000000000000000000TFTSet17",
-        "0201102002b000000000000000000000TFTSet17",
-        "0201102002b000000000000000000000TFTSet17"
+        "Beach Pop Swiftstrikers",
+        "Illbeats Trickshots",
+        "Tibbers! I Can't See the Stage"
       ]
     },
-    "0203102004203202b000000000000000TFTSet17": {
+    "KDA Trickshots": {
       "name": "KDA Trickshots",
       "champions": [
         {
@@ -2070,15 +2334,15 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (7)",
-      "planner_code": "0203102004203202b000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02030000000000000000000000000000TFTSet17",
-        "02050041000000000000000000000000TFTSet17",
-        "02010035012000000000000000000000TFTSet17"
+        "Beach Pop Swiftstrikers",
+        "Lifeguard on Duty",
+        "Tibbers! I Can't See the Stage"
       ]
     },
-    "0201704e000000000000000000000000TFTSet17": {
+    "Pentakill": {
       "name": "Pentakill",
       "champions": [
         {
@@ -2160,15 +2424,15 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "0201704e000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02023034000000000000000000000000TFTSet17",
-        "02012000000000000000000000000000TFTSet17",
-        "0201001c02d000000000000000000000TFTSet17"
+        "Classical Encore",
+        "Jazz Hitmakers",
+        "Jazz Renegades"
       ]
     },
-    "02031000000000000000000000000000TFTSet17": {
+    "Pentakill Arcanists": {
       "name": "Pentakill Arcanists",
       "champions": [
         {
@@ -2250,15 +2514,15 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (6)",
-      "planner_code": "02031000000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02030033000000000000000000000000TFTSet17",
-        "02050041000000000000000000000000TFTSet17",
-        "02042001000000000000000000000000TFTSet17"
+        "Hyperpop Arcanists",
+        "Lifeguard on Duty",
+        "True Damage Hitmakers"
       ]
     },
-    "0201702002b000000000000000000000TFTSet17": {
+    "Pentakill Trickshots": {
       "name": "Pentakill Trickshots",
       "champions": [
         {
@@ -2341,15 +2605,105 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (7)",
-      "planner_code": "0201702002b000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02010031050000000000000000000000TFTSet17",
-        "02050041000000000000000000000000TFTSet17",
-        "02010035012000000000000000000000TFTSet17"
+        "True Damage Renegades",
+        "Lifeguard on Duty",
+        "Tibbers! I Can't See the Stage"
       ]
     },
-    "0205002d000000000000000000000000TFTSet17": {
+    "R&B Arcanists": {
+      "name": "R&B Arcanists",
+      "champions": [
+        {
+          "name": "annie",
+          "items": [],
+          "tier": "2",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "swain",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "alistar",
+          "items": [
+            {
+              "name": "gargoyle stoneplate"
+            },
+            {
+              "name": "sunfire cape"
+            },
+            {
+              "name": "warmogs armor"
+            }
+          ],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": true
+        },
+        {
+          "name": "mel",
+          "items": [
+            {
+              "name": "jeweled gauntlet"
+            },
+            {
+              "name": "nashors tooth"
+            },
+            {
+              "name": "nashors tooth"
+            }
+          ],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": true
+        },
+        {
+          "name": "thresh",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "yorick",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "rell",
+          "items": [],
+          "tier": "5",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "vladimir",
+          "items": [],
+          "tier": "5",
+          "is_3_star": false,
+          "is_carry": false
+        }
+      ],
+      "tier": "A",
+      "play_style": "Fast 8",
+      "planner_code": "",
+      "tier_value": 0.8,
+      "pairs": [
+        "Heartsteel Slayers",
+        "KDA Choreographers",
+        "Synthwave Choreographers"
+      ]
+    },
+    "Rock Swiftstrikers": {
       "name": "Rock Swiftstrikers",
       "champions": [
         {
@@ -2431,15 +2785,15 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "0205002d000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02023034000000000000000000000000TFTSet17",
-        "02031020042000000000000000000000TFTSet17",
-        "02011042000000000000000000000000TFTSet17"
+        "Classical Encore",
+        "KDA Choreographers",
+        "Synthwave Choreographers"
       ]
     },
-    "0202d000000000000000000000000000TFTSet17": {
+    "Rock Trickshots": {
       "name": "Rock Trickshots",
       "champions": [
         {
@@ -2521,15 +2875,15 @@
       ],
       "tier": "A",
       "play_style": "Fast 8",
-      "planner_code": "0202d000000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02023034000000000000000000000000TFTSet17",
-        "02031020042000000000000000000000TFTSet17",
-        "02011042000000000000000000000000TFTSet17"
+        "Classical Encore",
+        "KDA Choreographers",
+        "Synthwave Choreographers"
       ]
     },
-    "02042001000000000000000000000000TFTSet17": {
+    "True Damage Hitmakers": {
       "name": "True Damage Hitmakers",
       "champions": [
         {
@@ -2611,15 +2965,15 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (7)",
-      "planner_code": "02042001000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "02030000000000000000000000000000TFTSet17",
-        "02031000000000000000000000000000TFTSet17",
-        "02010035012000000000000000000000TFTSet17"
+        "Beach Pop Swiftstrikers",
+        "Pentakill Arcanists",
+        "Tibbers! I Can't See the Stage"
       ]
     },
-    "02050000000000000000000000000000TFTSet17": {
+    "Axe Crescendo": {
       "name": "Axe Crescendo",
       "champions": [
         {
@@ -2701,15 +3055,15 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (5)",
-      "planner_code": "02050000000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "0203102004203202b000000000000000TFTSet17",
-        "0203e042000000000000000000000000TFTSet17",
-        "02042001000000000000000000000000TFTSet17"
+        "KDA Trickshots",
+        "Punch Line",
+        "True Damage Hitmakers"
       ]
     },
-    "02010035012000000000000000000000TFTSet17": {
+    "Bite Marks": {
       "name": "Bite Marks",
       "champions": [
         {
@@ -2791,15 +3145,195 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (5)",
-      "planner_code": "02010035012000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "0201102002b000000000000000000000TFTSet17",
-        "02042001000000000000000000000000TFTSet17",
-        "02042001000000000000000000000000TFTSet17"
+        "Pentakill Trickshots",
+        "Punch Line",
+        "True Damage Hitmakers"
       ]
     },
-    "02050041000000000000000000000000TFTSet17": {
+    "Dancin' n' Prancin'": {
+      "name": "Dancin' n' Prancin'",
+      "champions": [
+        {
+          "name": "lillia",
+          "items": [
+            {
+              "name": "archangels staff"
+            },
+            {
+              "name": "bloodthirster"
+            },
+            {
+              "name": "titans resolve"
+            }
+          ],
+          "tier": "1",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "neeko",
+          "items": [],
+          "tier": "1",
+          "is_3_star": true,
+          "is_carry": false
+        },
+        {
+          "name": "gragas",
+          "items": [],
+          "tier": "2",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "ekko",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "evelynn",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "ahri",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "leona",
+          "items": [
+            {
+              "name": "gargoyle stoneplate"
+            },
+            {
+              "name": "sunfire cape"
+            },
+            {
+              "name": "warmogs armor"
+            }
+          ],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": true
+        },
+        {
+          "name": "akali kda",
+          "items": [],
+          "tier": "5",
+          "is_3_star": false,
+          "is_carry": false
+        }
+      ],
+      "tier": "A",
+      "play_style": "Slow Roll (5)",
+      "planner_code": "",
+      "tier_value": 0.8,
+      "pairs": [
+        "Beach Pop Swiftstrikers",
+        "Illbeats Trickshots",
+        "Tibbers! I Can't See the Stage"
+      ]
+    },
+    "He's Electric": {
+      "name": "He's Electric",
+      "champions": [
+        {
+          "name": "kennen",
+          "items": [
+            {
+              "name": "edge of night"
+            },
+            {
+              "name": "hand of justice"
+            },
+            {
+              "name": "jeweled gauntlet"
+            }
+          ],
+          "tier": "1",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "lillia",
+          "items": [],
+          "tier": "1",
+          "is_3_star": true,
+          "is_carry": false
+        },
+        {
+          "name": "jax",
+          "items": [],
+          "tier": "2",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "nasus",
+          "items": [],
+          "tier": "2",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "ekko",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "ksante",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "senna",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "leona",
+          "items": [
+            {
+              "name": "gargoyle stoneplate"
+            },
+            {
+              "name": "sunfire cape"
+            },
+            {
+              "name": "warmogs armor"
+            }
+          ],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": true
+        }
+      ],
+      "tier": "A",
+      "play_style": "Slow Roll (5)",
+      "planner_code": "",
+      "tier_value": 0.8,
+      "pairs": [
+        "Beach Pop Swiftstrikers",
+        "Illbeats Trickshots",
+        "Pentakill Trickshots"
+      ]
+    },
+    "Lifeguard on Duty": {
       "name": "Lifeguard on Duty",
       "champions": [
         {
@@ -2881,12 +3415,192 @@
       ],
       "tier": "A",
       "play_style": "Slow Roll (6)",
-      "planner_code": "02050041000000000000000000000000TFTSet17",
+      "planner_code": "",
       "tier_value": 0.8,
       "pairs": [
-        "0203e042000000000000000000000000TFTSet17",
-        "02010035012000000000000000000000TFTSet17",
-        "02042001000000000000000000000000TFTSet17"
+        "Punch Line",
+        "Tibbers! I Can't See the Stage",
+        "True Damage Hitmakers"
+      ]
+    },
+    "Punch Line": {
+      "name": "Punch Line",
+      "champions": [
+        {
+          "name": "kayn",
+          "items": [],
+          "tier": "1",
+          "is_3_star": true,
+          "is_carry": false
+        },
+        {
+          "name": "sett",
+          "items": [
+            {
+              "name": "hand of justice"
+            },
+            {
+              "name": "infinity edge"
+            },
+            {
+              "name": "strikers flail"
+            }
+          ],
+          "tier": "1",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "ezreal",
+          "items": [],
+          "tier": "2",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "ksante",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "alune",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "leona",
+          "items": [
+            {
+              "name": "gargoyle stoneplate"
+            },
+            {
+              "name": "sunfire cape"
+            },
+            {
+              "name": "warmogs armor"
+            }
+          ],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": true
+        },
+        {
+          "name": "yone",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "aphelios",
+          "items": [],
+          "tier": "5",
+          "is_3_star": false,
+          "is_carry": false
+        }
+      ],
+      "tier": "A",
+      "play_style": "Slow Roll (5)",
+      "planner_code": "",
+      "tier_value": 0.8,
+      "pairs": [
+        "Beach Pop Swiftstrikers",
+        "Illbeats Trickshots",
+        "Lifeguard on Duty"
+      ]
+    },
+    "Tibbers! I Can't See the Stage": {
+      "name": "Tibbers! I Can't See the Stage",
+      "champions": [
+        {
+          "name": "elise",
+          "items": [],
+          "tier": "1",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "annie",
+          "items": [
+            {
+              "name": "jeweled gauntlet"
+            },
+            {
+              "name": "spear of shojin"
+            },
+            {
+              "name": "strikers flail"
+            }
+          ],
+          "tier": "2",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "ksante",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "tibbers",
+          "items": [
+            {
+              "name": "gargoyle stoneplate"
+            },
+            {
+              "name": "ionic spark"
+            },
+            {
+              "name": "warmogs armor"
+            }
+          ],
+          "tier": "3",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "aurora",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "jinx",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "shyvana",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "gwen",
+          "items": [],
+          "tier": "5",
+          "is_3_star": false,
+          "is_carry": false
+        }
+      ],
+      "tier": "A",
+      "play_style": "Slow Roll (6)",
+      "planner_code": "",
+      "tier_value": 0.8,
+      "pairs": [
+        "Illbeats Trickshots",
+        "Pentakill Trickshots",
+        "True Damage Hitmakers"
       ]
     }
   },
