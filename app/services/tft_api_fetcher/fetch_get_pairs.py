@@ -72,7 +72,10 @@ def fetch_pairs(comps: list[Composition], top_n: int = 3) -> dict[Composition, l
 
 
 def sorted_best_pairs(raw_pairs: dict[Composition, list[Composition]]) -> dict[str, dict]:
-    """Convert a mapping of compositions to a dict keyed by planner code.
+    """Convert a mapping of compositions to a dict keyed by composition name.
+
+    Planner codes are not used as keys because they can be empty or shared by several
+    compositions, which would make them overwrite each other.
 
     Args:
     ----
@@ -80,9 +83,10 @@ def sorted_best_pairs(raw_pairs: dict[Composition, list[Composition]]) -> dict[s
 
     Returns:
     -------
-        Dict of planner code → composition data with `pairs` as a list of paired planner codes.
+        Dict of composition name → composition data with `pairs` as a list of paired names.
 
     """
+    keys: dict[Composition, str] = unique_keys(list(raw_pairs))
     result: dict[str, dict] = {}
     for key, pairs in raw_pairs.items():
         sorted_key = CompositionSortedByChampionTier(
@@ -92,8 +96,21 @@ def sorted_best_pairs(raw_pairs: dict[Composition, list[Composition]]) -> dict[s
             play_style=key.play_style,
             planner_code=key.planner_code,
         )
-        result[key.planner_code] = {
+        result[keys[key]] = {
             **sorted_key.model_dump(),
-            "pairs": [pair.planner_code for pair in pairs],
+            "pairs": [keys[pair] for pair in pairs],
         }
     return result
+
+
+def unique_keys(comps: list[Composition]) -> dict[Composition, str]:
+    """Give each composition its name as key, adding a number if the name is repeated."""
+    keys: dict[Composition, str] = {}
+    used: set[str] = set()
+    for comp in comps:
+        key, n = comp.name, 2
+        while key in used:
+            key, n = f"{comp.name} ({n})", n + 1
+        used.add(key)
+        keys[comp] = key
+    return keys
