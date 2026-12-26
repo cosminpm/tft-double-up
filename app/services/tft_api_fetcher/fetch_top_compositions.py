@@ -3,8 +3,9 @@ from httpx import Response
 
 from app.config import Settings
 from app.services.tft_api_fetcher.fetch_extended_champs import (
+    build_planner_champs,
     composition_to_planner_code,
-    fetch_planner_composition,
+    fetch_planner_numbers,
     get_tft_set,
 )
 from app.services.tft_api_fetcher.models.composition import Champion, Composition
@@ -27,7 +28,7 @@ def fetch_top_compositions(
     Returns:
     -------
         list[Composition]: A list of parsed top-tier team compositions. Their planner codes are
-            empty if the TFT set being played is not in the planner response.
+            empty if the numbers of the TFT set being played are not known.
 
     """
     html_content = top_compositions_response.content.decode("utf-8", errors="ignore")
@@ -37,11 +38,12 @@ def fetch_top_compositions(
     champion_names: set[str] = {
         champion.name for composition in compositions for champion in composition.champions
     }
-    tft_set: str | None = get_tft_set(planner_codes_response, champion_names)
+    planner_numbers = fetch_planner_numbers(planner_codes_response)
+    tft_set: str | None = get_tft_set(planner_numbers, champion_names)
     if tft_set is None:
         return compositions
 
-    planner_champs = fetch_planner_composition(planner_codes_response, tft_set)
+    planner_champs = build_planner_champs(planner_numbers[tft_set])
     return build_planner_codes(compositions, planner_champs, tft_set)
 
 

@@ -1,5 +1,4 @@
 import heapq
-from collections import defaultdict
 
 from app.services.tft_api_fetcher.models.composition import Composition
 from app.services.tft_api_fetcher.models.response.best_pairs_model import (
@@ -17,8 +16,8 @@ def fetch_pairs(comps: list[Composition], top_n: int = 3) -> dict[Composition, l
 
         if len(overlap) > NUMBER_OF_COLLISIONS:
             return -1
-        # At least one of the collision is the carry
-        if any(champ.is_carry for champ in overlap):
+        # At least one of the collisions is a carry in either composition
+        if any(champ.is_carry for champ in [*c1.champions, *c2.champions] if champ in overlap):
             return -1
         return 1.0 / (1 + len(overlap))
 
@@ -36,17 +35,14 @@ def fetch_pairs(comps: list[Composition], top_n: int = 3) -> dict[Composition, l
 
     def total_pair_score(c1: Composition, c2: Composition) -> float:
         """Combine all valid scoring factors. If any return -1 → skip pair."""
-        scores = [
-            number_of_collisions(c1, c2) * 100,
-            last_b_tiers(c1, c2) * 10,
-            reroll_vs_fast_8(c1, c2),
-        ]
-
-        if any(s == -1 for s in scores):
+        collisions = number_of_collisions(c1, c2)
+        tiers = last_b_tiers(c1, c2)
+        if -1 in (collisions, tiers):
             return -1
-        return sum(scores)
+        return sum([collisions * 100, tiers * 10, reroll_vs_fast_8(c1, c2)])
 
-    result: dict[Composition, list[tuple[float, Composition]]] = defaultdict(list)
+    # Every composition is kept, even if no other one is a valid pair for it
+    result: dict[Composition, list[tuple[float, Composition]]] = {comp: [] for comp in comps}
 
     for i, comp_1 in enumerate(comps):
         for j in range(i + 1, len(comps)):
@@ -90,7 +86,7 @@ def sorted_best_pairs(raw_pairs: dict[Composition, list[Composition]]) -> dict[s
     result: dict[str, dict] = {}
     for key, pairs in raw_pairs.items():
         sorted_key = CompositionSortedByChampionTier(
-            name=key.name,
+            name=keys[key],
             champions=list(key.champions),
             tier=key.tier,
             play_style=key.play_style,
