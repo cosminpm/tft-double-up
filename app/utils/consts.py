@@ -1,5 +1,8 @@
 TIER_ORDER = {"S": 1, "A": 0.8, "B": 0.6, "C": 0.4, "D": 0.2, "F": 0}
 NUMBER_OF_COLLISIONS: int = 2
+# A partner one tier lower is worth 1 point less and one two tiers lower, 2 points. So an A tier
+# with the same play style goes before an S tier with another one, but a B tier does not.
+SAME_PLAY_STYLE_SCORE: float = 1.5
 # Share of the champions a TFT set must contain to be the one being played. Champions return
 # between sets, so a wrong set still matches about a third of them.
 MIN_SET_MATCH: float = 0.8
