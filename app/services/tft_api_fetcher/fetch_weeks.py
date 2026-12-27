@@ -43,6 +43,7 @@ def build_week(end: str, data: dict, planner_numbers: dict[str, dict[str, int]])
             name=comp["name"],
             tier=comp["tier"],
             play_style=comp["play_style"],
+            needs_augment=comp.get("needs_augment", False),
             champions={Champion.model_validate(champion) for champion in comp["champions"]},
         )
         for comp in data["best_pairs"].values()

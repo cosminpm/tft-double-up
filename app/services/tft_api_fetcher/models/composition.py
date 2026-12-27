@@ -62,6 +62,7 @@ class Composition(BaseModel):
     tier: str
     play_style: str
     planner_code: str = ""
+    needs_augment: bool = False
 
     @computed_field
     def tier_value(self) -> float:
@@ -101,5 +102,7 @@ class Composition(BaseModel):
         play_style_soup = tag.select_one(".team-playstyle")
         play_style = play_style_soup.text.strip() if play_style_soup else None
 
-        return cls(name=name, play_style=play_style, tier=tier)
+        needs_augment = tag.select_one(".team-playstyle.augment") is not None
+
+        return cls(name=name, play_style=play_style, tier=tier, needs_augment=needs_augment)
 
