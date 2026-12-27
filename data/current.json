@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "best_pairs": {
     "Beach Pop Swiftstrikers": {
       "name": "Beach Pop Swiftstrikers",
@@ -4426,26 +4426,10 @@
   },
   "changes": {
     "days": 7,
-    "up": [
-      {
-        "name": "Classical Encore",
-        "tier": "S",
-        "old_tier": "A"
-      },
-      {
-        "name": "Pentakill Swiftstrikers",
-        "tier": "S",
-        "old_tier": "A"
-      }
-    ],
+    "up": [],
     "down": [
       {
         "name": "Beach Pop Juggernauts",
-        "tier": "A",
-        "old_tier": "S"
-      },
-      {
-        "name": "EDM Bodyguards",
         "tier": "A",
         "old_tier": "S"
       },
