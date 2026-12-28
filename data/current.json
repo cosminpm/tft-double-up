@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "best_pairs": {
     "Beach Pop Swiftstrikers": {
       "name": "Beach Pop Swiftstrikers",
@@ -87,9 +87,9 @@
       "needs_augment": false,
       "tier_value": 1,
       "pairs": [
+        "EDM Bodyguards",
         "True Damage Renegades",
-        "Illbeats Trickshots",
-        "KDA Prodigies"
+        "Illbeats Trickshots"
       ]
     },
     "Classical Encore": {
@@ -181,6 +181,104 @@
         "KDA Choreographers",
         "Pentakill",
         "Rock Swiftstrikers"
+      ]
+    },
+    "EDM Bodyguards": {
+      "name": "EDM Bodyguards",
+      "champions": [
+        {
+          "name": "kennen",
+          "items": [],
+          "tier": "1",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "lillia",
+          "items": [],
+          "tier": "1",
+          "is_3_star": true,
+          "is_carry": false
+        },
+        {
+          "name": "jax",
+          "items": [
+            {
+              "name": "bloodthirster"
+            },
+            {
+              "name": "spear of shojin"
+            },
+            {
+              "name": "titans resolve"
+            }
+          ],
+          "tier": "2",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "nasus",
+          "items": [
+            {
+              "name": "gargoyle stoneplate"
+            },
+            {
+              "name": "spirit visage"
+            },
+            {
+              "name": "warmogs armor"
+            }
+          ],
+          "tier": "2",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "seraphine",
+          "items": [
+            {
+              "name": "morellonomicon"
+            },
+            {
+              "name": "void staff"
+            }
+          ],
+          "tier": "2",
+          "is_3_star": true,
+          "is_carry": true
+        },
+        {
+          "name": "ksante",
+          "items": [],
+          "tier": "3",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "leona",
+          "items": [],
+          "tier": "4",
+          "is_3_star": false,
+          "is_carry": false
+        },
+        {
+          "name": "vi",
+          "items": [],
+          "tier": "5",
+          "is_3_star": false,
+          "is_carry": false
+        }
+      ],
+      "tier": "S",
+      "play_style": "Slow Roll (6)",
+      "planner_code": "0240740f41141241344a427438000000TFTSet19",
+      "needs_augment": false,
+      "tier_value": 1,
+      "pairs": [
+        "Beach Pop Swiftstrikers",
+        "Illbeats Trickshots",
+        "Pentakill Trickshots"
       ]
     },
     "Illbeats Trickshots": {
@@ -278,7 +376,7 @@
       "pairs": [
         "Beach Pop Swiftstrikers",
         "True Damage Renegades",
-        "Beach Pop Choreographers"
+        "EDM Bodyguards"
       ]
     },
     "Pentakill Swiftstrikers": {
@@ -338,10 +436,17 @@
         },
         {
           "name": "mel",
-          "items": [],
+          "items": [
+            {
+              "name": "morellonomicon"
+            },
+            {
+              "name": "void staff"
+            }
+          ],
           "tier": "4",
           "is_3_star": false,
-          "is_carry": false
+          "is_carry": true
         },
         {
           "name": "yorick",
@@ -350,7 +455,7 @@
               "name": "gargoyle stoneplate"
             },
             {
-              "name": "sunfire cape"
+              "name": "spirit visage"
             },
             {
               "name": "warmogs armor"
@@ -554,97 +659,6 @@
         "Synthwave Choreographers"
       ]
     },
-    "EDM Bodyguards": {
-      "name": "EDM Bodyguards",
-      "champions": [
-        {
-          "name": "kennen",
-          "items": [],
-          "tier": "1",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "lillia",
-          "items": [],
-          "tier": "1",
-          "is_3_star": true,
-          "is_carry": false
-        },
-        {
-          "name": "jax",
-          "items": [
-            {
-              "name": "bloodthirster"
-            },
-            {
-              "name": "spear of shojin"
-            },
-            {
-              "name": "titans resolve"
-            }
-          ],
-          "tier": "2",
-          "is_3_star": true,
-          "is_carry": true
-        },
-        {
-          "name": "nasus",
-          "items": [
-            {
-              "name": "gargoyle stoneplate"
-            },
-            {
-              "name": "spirit visage"
-            },
-            {
-              "name": "warmogs armor"
-            }
-          ],
-          "tier": "2",
-          "is_3_star": true,
-          "is_carry": true
-        },
-        {
-          "name": "seraphine",
-          "items": [],
-          "tier": "2",
-          "is_3_star": true,
-          "is_carry": false
-        },
-        {
-          "name": "ksante",
-          "items": [],
-          "tier": "3",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "leona",
-          "items": [],
-          "tier": "4",
-          "is_3_star": false,
-          "is_carry": false
-        },
-        {
-          "name": "vi",
-          "items": [],
-          "tier": "5",
-          "is_3_star": false,
-          "is_carry": false
-        }
-      ],
-      "tier": "A",
-      "play_style": "Slow Roll (6)",
-      "planner_code": "0240740f41141241344a427438000000TFTSet19",
-      "needs_augment": false,
-      "tier_value": 0.8,
-      "pairs": [
-        "Beach Pop Swiftstrikers",
-        "Illbeats Trickshots",
-        "Pentakill Trickshots"
-      ]
-    },
     "Synthwave Choreographers": {
       "name": "Synthwave Choreographers",
       "champions": [
@@ -822,9 +836,9 @@
       "needs_augment": false,
       "tier_value": 0.8,
       "pairs": [
-        "Illbeats Trickshots",
         "True Damage Renegades",
-        "True Damage Hitmakers"
+        "Illbeats Trickshots",
+        "EDM Bodyguards"
       ]
     },
     "Beach Pop Renegades": {
@@ -913,8 +927,8 @@
       "needs_augment": false,
       "tier_value": 0.8,
       "pairs": [
-        "Classical Encore",
         "Pentakill Swiftstrikers",
+        "Classical Encore",
         "R&B Arcanists"
       ]
     },
@@ -1005,8 +1019,8 @@
       "tier_value": 0.8,
       "pairs": [
         "Beach Pop Swiftstrikers",
-        "Illbeats Trickshots",
-        "True Damage Renegades"
+        "EDM Bodyguards",
+        "Illbeats Trickshots"
       ]
     },
     "Composer Prodigies": {
@@ -1089,8 +1103,8 @@
       "tier_value": 0.8,
       "pairs": [
         "Beach Pop Swiftstrikers",
-        "Beach Pop Choreographers",
-        "EDM Swiftstrikers"
+        "EDM Bodyguards",
+        "Beach Pop Choreographers"
       ]
     },
     "EDM Swiftstrikers": {
@@ -1270,8 +1284,8 @@
       "needs_augment": false,
       "tier_value": 0.8,
       "pairs": [
-        "Classical Encore",
         "Pentakill Swiftstrikers",
+        "Classical Encore",
         "Heartsteel Slayers"
       ]
     },
@@ -2091,8 +2105,8 @@
       "tier_value": 0.8,
       "pairs": [
         "True Damage Renegades",
-        "Beach Pop Choreographers",
-        "Pentakill Trickshots"
+        "EDM Bodyguards",
+        "Beach Pop Choreographers"
       ]
     },
     "KDA Choreographers": {
@@ -2545,8 +2559,8 @@
       "needs_augment": false,
       "tier_value": 0.8,
       "pairs": [
+        "EDM Bodyguards",
         "Beach Pop Choreographers",
-        "Choreography Slayers",
         "True Damage Hitmakers"
       ]
     },
@@ -2637,8 +2651,8 @@
       "needs_augment": false,
       "tier_value": 0.8,
       "pairs": [
+        "EDM Bodyguards",
         "True Damage Renegades",
-        "EDM Swiftstrikers",
         "Jazz Swiftstrikers"
       ]
     },
@@ -3183,8 +3197,8 @@
       "needs_augment": true,
       "tier_value": 0.8,
       "pairs": [
+        "EDM Bodyguards",
         "Beach Pop Choreographers",
-        "KDA Trickshots",
         "Pentakill Trickshots"
       ]
     },
@@ -3668,12 +3682,22 @@
     "sunfire cape": "https://sunderarmor.com/items/SunfireCape.png",
     "warmogs armor": "https://sunderarmor.com/items/WarmogsArmor.png",
     "vladimir": "https://sunderarmor.com/characters/Skin/19/Vladimir.png",
+    "kennen": "https://sunderarmor.com/characters/Skin/19/Kennen.png",
+    "lillia": "https://sunderarmor.com/characters/Skin/19/Lillia.png",
+    "spirit visage": "https://sunderarmor.com/items/SpiritVisage.png",
+    "jax": "https://sunderarmor.com/characters/Skin/19/Jax.png",
+    "bloodthirster": "https://sunderarmor.com/items/Bloodthirster.png",
+    "spear of shojin": "https://sunderarmor.com/items/SpearofShojin.png",
+    "titans resolve": "https://sunderarmor.com/items/TitansResolve.png",
+    "seraphine": "https://sunderarmor.com/characters/Skin/19/Seraphine.png",
+    "morellonomicon": "https://sunderarmor.com/items/Morellonomicon.png",
+    "void staff": "https://sunderarmor.com/items/VoidStaff.png",
+    "leona": "https://sunderarmor.com/characters/Skin/19/Leona.png",
+    "vi": "https://sunderarmor.com/characters/Skin/19/Vi.png",
     "olaf": "https://sunderarmor.com/characters/Skin/19/Olaf.png",
     "illaoi": "https://sunderarmor.com/characters/Skin/19/Illaoi.png",
     "braum": "https://sunderarmor.com/characters/Skin/19/Braum.png",
-    "spirit visage": "https://sunderarmor.com/items/SpiritVisage.png",
     "draven": "https://sunderarmor.com/characters/Skin/19/Draven.png",
-    "spear of shojin": "https://sunderarmor.com/items/SpearofShojin.png",
     "strikers flail": "https://sunderarmor.com/items/StrikersFlail.png",
     "kaisa": "https://sunderarmor.com/characters/Skin/19/Kaisa.png",
     "red buff": "https://sunderarmor.com/items/RedBuff.png",
@@ -3685,7 +3709,6 @@
     "guinsoos rageblade": "https://sunderarmor.com/items/GuinsoosRageblade.png",
     "jeweled gauntlet": "https://sunderarmor.com/items/JeweledGauntlet.png",
     "locke": "https://sunderarmor.com/characters/Skin/19/Locke.png",
-    "kennen": "https://sunderarmor.com/characters/Skin/19/Kennen.png",
     "gragas": "https://sunderarmor.com/characters/Skin/19/Gragas.png",
     "qiyana": "https://sunderarmor.com/characters/Skin/19/Qiyana.png",
     "edge of night": "https://sunderarmor.com/items/EdgeofNight.png",
@@ -3696,13 +3719,6 @@
     "graves": "https://sunderarmor.com/characters/Skin/19/Graves.png",
     "krakens fury": "https://sunderarmor.com/items/KrakensFury.png",
     "pyke": "https://sunderarmor.com/characters/Skin/19/Pyke.png",
-    "lillia": "https://sunderarmor.com/characters/Skin/19/Lillia.png",
-    "jax": "https://sunderarmor.com/characters/Skin/19/Jax.png",
-    "bloodthirster": "https://sunderarmor.com/items/Bloodthirster.png",
-    "titans resolve": "https://sunderarmor.com/items/TitansResolve.png",
-    "seraphine": "https://sunderarmor.com/characters/Skin/19/Seraphine.png",
-    "leona": "https://sunderarmor.com/characters/Skin/19/Leona.png",
-    "vi": "https://sunderarmor.com/characters/Skin/19/Vi.png",
     "ahri": "https://sunderarmor.com/characters/Skin/19/Ahri.png",
     "garen": "https://sunderarmor.com/characters/Skin/19/Garen.png",
     "yuumi": "https://sunderarmor.com/characters/Skin/19/Yuumi.png",
@@ -3744,7 +3760,6 @@
     "shyvana": "https://sunderarmor.com/characters/Skin/19/Shyvana.png",
     "gwen": "https://sunderarmor.com/characters/Skin/19/Gwen.png",
     "nunu": "https://sunderarmor.com/characters/Skin/19/Nunu.png",
-    "morellonomicon": "https://sunderarmor.com/items/Morellonomicon.png",
     "akali kda": "https://sunderarmor.com/characters/Skin/19/AkaliKDA.png",
     "neeko": "https://sunderarmor.com/characters/Skin/19/Neeko.png",
     "samira": "https://sunderarmor.com/characters/Skin/19/Samira.png",
@@ -4466,7 +4481,13 @@
   },
   "changes": {
     "days": 7,
-    "up": [],
+    "up": [
+      {
+        "name": "EDM Bodyguards",
+        "tier": "S",
+        "old_tier": "A"
+      }
+    ],
     "down": [
       {
         "name": "Beach Pop Juggernauts",
@@ -4482,6 +4503,10 @@
     "new": []
   },
   "weeks": [
+    {
+      "start": "2026-12-21",
+      "end": "2026-12-27"
+    },
     {
       "start": "2026-12-14",
       "end": "2026-12-20"
