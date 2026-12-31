@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "best_pairs": {
     "Beach Pop Swiftstrikers": {
       "name": "Beach Pop Swiftstrikers",
@@ -4488,18 +4488,7 @@
         "old_tier": "A"
       }
     ],
-    "down": [
-      {
-        "name": "Beach Pop Juggernauts",
-        "tier": "A",
-        "old_tier": "S"
-      },
-      {
-        "name": "Synthwave Choreographers",
-        "tier": "A",
-        "old_tier": "S"
-      }
-    ],
+    "down": [],
     "new": []
   },
   "weeks": [
